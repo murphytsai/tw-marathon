@@ -1766,8 +1766,8 @@
     ],
     "max_km": 48.6,
     "organizer": "臺灣鄉鎮之美公益協會",
-    "status": "8月06日 ~ 12月05日 (最後三天)",
-    "status_raw": "8月06日 ~ 12月05日 (最後三天)",
+    "status": "8月06日 ~ 12月05日 (最後二天)",
+    "status_raw": "8月06日 ~ 12月05日 (最後二天)",
     "reg_state": "open",
     "is_past": false,
     "is_new": false,
@@ -2523,8 +2523,8 @@
     ],
     "max_km": 42.195,
     "organizer": "影流文創有限公司",
-    "status": "9月12日 ~ 12月06日 (最後四天)",
-    "status_raw": "9月12日 ~ 12月06日 (最後四天)",
+    "status": "9月12日 ~ 12月06日 (最後三天)",
+    "status_raw": "9月12日 ~ 12月06日 (最後三天)",
     "reg_state": "open",
     "is_past": false,
     "is_new": false,
@@ -2532,13 +2532,13 @@
     "year": 2027
   },
   {
-    "name": "2027 臺中 MIZUNO 都會國際半程馬拉松",
+    "name": "2027 台中都會國際半程馬拉松",
     "link": "https://ctrun.tw/MZ270117",
-    "date_raw": "01/17 日",
+    "date_raw": "01/17 日 06:30",
     "month": 1,
     "day": 17,
     "weekday": "日",
-    "start_time": "",
+    "start_time": "06:30",
     "location": "臺中市西屯區中央球場",
     "region": "臺中市",
     "distances": [
@@ -2569,7 +2569,7 @@
     "status_raw": "已截止",
     "reg_state": "closed",
     "is_past": false,
-    "is_new": false,
+    "is_new": true,
     "month_tag": "",
     "year": 2027
   },
@@ -2660,8 +2660,8 @@
     ],
     "max_km": 21.0,
     "organizer": "鉑金運動行銷有限公司",
-    "status": "8月26日 ~ 12月06日 (最後四天)",
-    "status_raw": "8月26日 ~ 12月06日 (最後四天)",
+    "status": "8月26日 ~ 12月06日 (最後三天)",
+    "status_raw": "8月26日 ~ 12月06日 (最後三天)",
     "reg_state": "open",
     "is_past": false,
     "is_new": false,
@@ -3174,7 +3174,7 @@
     "status_raw": "~ 1月18日",
     "reg_state": "closed",
     "is_past": false,
-    "is_new": true,
+    "is_new": false,
     "month_tag": "",
     "year": 2027
   },
@@ -3448,36 +3448,6 @@
     "year": 2027
   },
   {
-    "name": "2027 臺北長跑扶輪社長明賞超馬盃50公里挑戰賽",
-    "link": "https://bao-ming.com/eb/content/7236#34258",
-    "date_raw": "02/27 六 06:00",
-    "month": 2,
-    "day": 27,
-    "weekday": "六",
-    "start_time": "06:00",
-    "location": "臺北市松山區臺北田徑場",
-    "region": "臺北市",
-    "distances": [
-      {
-        "label": "50K",
-        "fee": 2000,
-        "limit": 100
-      }
-    ],
-    "categories": [
-      "全馬"
-    ],
-    "max_km": 50.0,
-    "organizer": "臺北長跑扶輪社/長明賞",
-    "status": "10月15日 ~ 12月31日",
-    "status_raw": "10月15日 ~ 12月31日",
-    "reg_state": "open",
-    "is_past": false,
-    "is_new": false,
-    "month_tag": "",
-    "year": 2027
-  },
-  {
     "name": "2027 耀動高樹六堆騰飛馬拉松",
     "link": "https://www.joinnow.com.tw/about.php?cnt_id=154&type=1",
     "date_raw": "02/27 六 06:00",
@@ -3519,6 +3489,36 @@
     "organizer": "高樹鄉公所",
     "status": "11月15日 ~ 12月31日",
     "status_raw": "11月15日 ~ 12月31日",
+    "reg_state": "open",
+    "is_past": false,
+    "is_new": false,
+    "month_tag": "",
+    "year": 2027
+  },
+  {
+    "name": "2027 臺北長跑扶輪社長明賞超馬盃50公里挑戰賽",
+    "link": "https://bao-ming.com/eb/content/7236#34258",
+    "date_raw": "02/27 六 06:00",
+    "month": 2,
+    "day": 27,
+    "weekday": "六",
+    "start_time": "06:00",
+    "location": "臺北市松山區臺北田徑場",
+    "region": "臺北市",
+    "distances": [
+      {
+        "label": "50K",
+        "fee": 2000,
+        "limit": 100
+      }
+    ],
+    "categories": [
+      "全馬"
+    ],
+    "max_km": 50.0,
+    "organizer": "臺北長跑扶輪社/長明賞",
+    "status": "10月15日 ~ 12月31日",
+    "status_raw": "10月15日 ~ 12月31日",
     "reg_state": "open",
     "is_past": false,
     "is_new": false,
@@ -4425,11 +4425,11 @@
     ],
     "max_km": 42.195,
     "organizer": "高雄市鳳山慢跑協會",
-    "status": "已截止",
-    "status_raw": "已截止",
-    "reg_state": "closed",
+    "status": "10月18日 ~ 12月20日",
+    "status_raw": "10月18日 ~ 12月20日",
+    "reg_state": "open",
     "is_past": false,
-    "is_new": false,
+    "is_new": true,
     "month_tag": "",
     "year": 2027
   },
@@ -4478,6 +4478,47 @@
     "reg_state": "open",
     "is_past": false,
     "is_new": false,
+    "month_tag": "",
+    "year": 2027
+  },
+  {
+    "name": "2027東海大學故事盃馬拉松",
+    "link": "https://www.focusline.com.tw/270327JA/?promo=taipeimarathon",
+    "date_raw": "03/20 六 07:00",
+    "month": 3,
+    "day": 20,
+    "weekday": "六",
+    "start_time": "07:00",
+    "location": "臺中東海大學 東海湖東側草坪（臺中市西屯區台灣大道四段1727號）",
+    "region": "其他",
+    "distances": [
+      {
+        "label": "21K",
+        "fee": null,
+        "limit": null
+      },
+      {
+        "label": "8.4K",
+        "fee": null,
+        "limit": null
+      },
+      {
+        "label": "4.2K",
+        "fee": null,
+        "limit": null
+      }
+    ],
+    "categories": [
+      "休閒",
+      "半馬"
+    ],
+    "max_km": 21.0,
+    "organizer": "東海大學台中校友會",
+    "status": "",
+    "status_raw": "",
+    "reg_state": "upcoming",
+    "is_past": false,
+    "is_new": true,
     "month_tag": "",
     "year": 2027
   },
@@ -5176,53 +5217,6 @@
     "year": 2027
   },
   {
-    "name": "2027 第八屆BC臺灣柏釧公益路跑",
-    "link": "https://lohasnet.tw/#/event",
-    "date_raw": "04/10 六",
-    "month": 4,
-    "day": 10,
-    "weekday": "六",
-    "start_time": "",
-    "location": "彰化縣彰化市台灣BC柏釧企業(股)公司",
-    "region": "彰化縣",
-    "distances": [
-      {
-        "label": "21K",
-        "fee": null,
-        "limit": null
-      },
-      {
-        "label": "10K",
-        "fee": null,
-        "limit": null
-      },
-      {
-        "label": "5K",
-        "fee": null,
-        "limit": null
-      },
-      {
-        "label": "3K",
-        "fee": null,
-        "limit": null
-      }
-    ],
-    "categories": [
-      "10K+",
-      "休閒",
-      "半馬"
-    ],
-    "max_km": 21.0,
-    "organizer": "彰化縣體育會/臺灣柏釧企業股份有限公司",
-    "status": "",
-    "status_raw": "",
-    "reg_state": "upcoming",
-    "is_past": false,
-    "is_new": false,
-    "month_tag": "",
-    "year": 2027
-  },
-  {
     "name": "7th CRUFU RUN 夸父追日跨夜接力賽-東臺灣站",
     "link": "",
     "date_raw": "04/10 六",
@@ -5332,6 +5326,53 @@
     "reg_state": "open",
     "is_past": false,
     "is_new": false,
+    "month_tag": "",
+    "year": 2027
+  },
+  {
+    "name": "2027 第八屆BC臺灣柏釧公益路跑",
+    "link": "https://lohasnet.tw/BCRacing2027/",
+    "date_raw": "04/10 六 06:00",
+    "month": 4,
+    "day": 10,
+    "weekday": "六",
+    "start_time": "06:00",
+    "location": "彰化縣彰化市台灣BC柏釧企業(股)公司",
+    "region": "彰化縣",
+    "distances": [
+      {
+        "label": "21K",
+        "fee": null,
+        "limit": 1000
+      },
+      {
+        "label": "10K",
+        "fee": null,
+        "limit": 1000
+      },
+      {
+        "label": "5K",
+        "fee": null,
+        "limit": 1000
+      },
+      {
+        "label": "3K",
+        "fee": null,
+        "limit": 1000
+      }
+    ],
+    "categories": [
+      "10K+",
+      "休閒",
+      "半馬"
+    ],
+    "max_km": 21.0,
+    "organizer": "彰化縣體育會/臺灣柏釧企業股份有限公司",
+    "status": "12月03日 ~ 1月19日",
+    "status_raw": "12月03日 ~ 1月19日",
+    "reg_state": "closed",
+    "is_past": false,
+    "is_new": true,
     "month_tag": "",
     "year": 2027
   },
@@ -6231,7 +6272,7 @@
     "status_raw": "",
     "reg_state": "upcoming",
     "is_past": false,
-    "is_new": true,
+    "is_new": false,
     "month_tag": "8月",
     "year": 2027
   },
