@@ -29,7 +29,7 @@
     "status": "",
     "status_raw": "",
     "reg_state": "upcoming",
-    "is_past": false,
+    "is_past": true,
     "is_new": false,
     "month_tag": "12月",
     "year": 2026
@@ -64,7 +64,7 @@
     "status": "",
     "status_raw": "",
     "reg_state": "upcoming",
-    "is_past": false,
+    "is_past": true,
     "is_new": false,
     "month_tag": "",
     "year": 2026
@@ -104,7 +104,7 @@
     "status": "已截止",
     "status_raw": "已截止",
     "reg_state": "closed",
-    "is_past": false,
+    "is_past": true,
     "is_new": false,
     "month_tag": "",
     "year": 2026
@@ -166,7 +166,7 @@
     "status": "已截止",
     "status_raw": "已截止",
     "reg_state": "closed",
-    "is_past": false,
+    "is_past": true,
     "is_new": false,
     "month_tag": "",
     "year": 2026
@@ -208,7 +208,7 @@
     "status": "已截止",
     "status_raw": "已截止",
     "reg_state": "closed",
-    "is_past": false,
+    "is_past": true,
     "is_new": false,
     "month_tag": "",
     "year": 2026
@@ -255,7 +255,7 @@
     "status": "已截止",
     "status_raw": "已截止",
     "reg_state": "closed",
-    "is_past": false,
+    "is_past": true,
     "is_new": false,
     "month_tag": "",
     "year": 2026
@@ -1151,7 +1151,7 @@
     "status_raw": "已截止",
     "reg_state": "closed",
     "is_past": false,
-    "is_new": false,
+    "is_new": true,
     "month_tag": "",
     "year": 2026
   },
@@ -1766,8 +1766,8 @@
     ],
     "max_km": 48.6,
     "organizer": "臺灣鄉鎮之美公益協會",
-    "status": "8月06日 ~ 12月05日 (最後二天)",
-    "status_raw": "8月06日 ~ 12月05日 (最後二天)",
+    "status": "8月06日 ~ 12月05日 (最後一天)",
+    "status_raw": "8月06日 ~ 12月05日 (最後一天)",
     "reg_state": "open",
     "is_past": false,
     "is_new": false,
@@ -2523,8 +2523,8 @@
     ],
     "max_km": 42.195,
     "organizer": "影流文創有限公司",
-    "status": "9月12日 ~ 12月06日 (最後三天)",
-    "status_raw": "9月12日 ~ 12月06日 (最後三天)",
+    "status": "9月12日 ~ 12月06日 (最後二天)",
+    "status_raw": "9月12日 ~ 12月06日 (最後二天)",
     "reg_state": "open",
     "is_past": false,
     "is_new": false,
@@ -2660,8 +2660,8 @@
     ],
     "max_km": 21.0,
     "organizer": "鉑金運動行銷有限公司",
-    "status": "8月26日 ~ 12月06日 (最後三天)",
-    "status_raw": "8月26日 ~ 12月06日 (最後三天)",
+    "status": "8月26日 ~ 12月06日 (最後二天)",
+    "status_raw": "8月26日 ~ 12月06日 (最後二天)",
     "reg_state": "open",
     "is_past": false,
     "is_new": false,
@@ -2977,7 +2977,7 @@
   },
   {
     "name": "2027 真武山翡翠水庫超級馬拉松",
-    "link": "",
+    "link": "https://www.focusline.com.tw/270210JS",
     "date_raw": "02/10 三 06:00",
     "month": 2,
     "day": 10,
@@ -2987,19 +2987,19 @@
     "region": "新北市",
     "distances": [
       {
-        "label": "44K",
-        "fee": null,
-        "limit": null
+        "label": "45K",
+        "fee": 1380,
+        "limit": 350
       },
       {
-        "label": "25K",
-        "fee": null,
-        "limit": null
+        "label": "26K",
+        "fee": 1180,
+        "limit": 350
       },
       {
         "label": "12K",
-        "fee": null,
-        "limit": null
+        "fee": 980,
+        "limit": 100
       }
     ],
     "categories": [
@@ -3007,11 +3007,11 @@
       "全馬",
       "半馬"
     ],
-    "max_km": 44.0,
+    "max_km": 45.0,
     "organizer": "真武山受玄宮",
-    "status": "",
-    "status_raw": "",
-    "reg_state": "upcoming",
+    "status": "12月05日 ~ 1月15日",
+    "status_raw": "12月05日 ~ 1月15日",
+    "reg_state": "closed",
     "is_past": false,
     "is_new": true,
     "month_tag": "2月",
@@ -3793,53 +3793,42 @@
     "year": 2027
   },
   {
-    "name": "2027 晚崙西亞東河馬拉松",
-    "link": "",
-    "date_raw": "03/07 日",
+    "name": "2027 臺南古都國際半程馬拉松",
+    "link": "https://bao-ming.com/eb/content/7181#33748",
+    "date_raw": "03/07 日 05:30",
     "month": 3,
     "day": 7,
     "weekday": "日",
-    "start_time": "",
-    "location": "臺東縣東河鄉東河國小",
-    "region": "臺東縣",
+    "start_time": "05:30",
+    "location": "臺南市安平區永華市政中心南島路",
+    "region": "臺南市",
     "distances": [
       {
-        "label": "42.195K",
-        "fee": null,
-        "limit": null
+        "label": "21.0975K",
+        "fee": 1100,
+        "limit": 10500
       },
       {
-        "label": "21K",
-        "fee": null,
-        "limit": null
+        "label": "10K",
+        "fee": 950,
+        "limit": 9500
       },
       {
-        "label": "12K",
-        "fee": null,
-        "limit": null
-      },
-      {
-        "label": "6K",
-        "fee": null,
-        "limit": null
-      },
-      {
-        "label": "2K",
-        "fee": null,
-        "limit": null
+        "label": "5K",
+        "fee": 550,
+        "limit": 5000
       }
     ],
     "categories": [
       "10K+",
       "休閒",
-      "全馬",
       "半馬"
     ],
-    "max_km": 42.195,
-    "organizer": "臺東縣東河鄉公所",
-    "status": "",
-    "status_raw": "",
-    "reg_state": "upcoming",
+    "max_km": 21.0975,
+    "organizer": "臺南市政府",
+    "status": "已截止",
+    "status_raw": "已截止",
+    "reg_state": "closed",
     "is_past": false,
     "is_new": false,
     "month_tag": "",
@@ -3882,44 +3871,44 @@
     "year": 2027
   },
   {
-    "name": "2027 臺南古都國際半程馬拉松",
-    "link": "https://bao-ming.com/eb/content/7181#33748",
-    "date_raw": "03/07 日 05:30",
+    "name": "2027 晚崙西亞東河馬拉松",
+    "link": "https://bao-ming.com/eb/content/7260#34518",
+    "date_raw": "03/07 日 06:00",
     "month": 3,
     "day": 7,
     "weekday": "日",
-    "start_time": "05:30",
-    "location": "臺南市安平區永華市政中心南島路",
-    "region": "臺南市",
+    "start_time": "06:00",
+    "location": "臺東縣東河鄉東河國小",
+    "region": "臺東縣",
     "distances": [
       {
-        "label": "21.0975K",
+        "label": "42.195K",
+        "fee": 1400,
+        "limit": 500
+      },
+      {
+        "label": "21K",
+        "fee": 1250,
+        "limit": 500
+      },
+      {
+        "label": "8K",
         "fee": 1100,
-        "limit": 10500
-      },
-      {
-        "label": "10K",
-        "fee": 950,
-        "limit": 9500
-      },
-      {
-        "label": "5K",
-        "fee": 550,
-        "limit": 5000
+        "limit": 500
       }
     ],
     "categories": [
-      "10K+",
       "休閒",
+      "全馬",
       "半馬"
     ],
-    "max_km": 21.0975,
-    "organizer": "臺南市政府",
-    "status": "已截止",
-    "status_raw": "已截止",
+    "max_km": 42.195,
+    "organizer": "臺東縣東河鄉公所",
+    "status": "11月18日 ~ 2月10日",
+    "status_raw": "11月18日 ~ 2月10日",
     "reg_state": "closed",
     "is_past": false,
-    "is_new": false,
+    "is_new": true,
     "month_tag": "",
     "year": 2027
   },
@@ -4080,7 +4069,7 @@
   },
   {
     "name": "2027 花蓮太平洋浪花半程馬拉松",
-    "link": "",
+    "link": "https://irunner.biji.co/eastcoast2027",
     "date_raw": "03/13 六",
     "month": 3,
     "day": 13,
@@ -4112,11 +4101,11 @@
     ],
     "max_km": 21.0,
     "organizer": "花蓮縣體育會",
-    "status": "",
-    "status_raw": "",
+    "status": "12月07日 ~ 1月31日",
+    "status_raw": "12月07日 ~ 1月31日",
     "reg_state": "upcoming",
     "is_past": false,
-    "is_new": false,
+    "is_new": true,
     "month_tag": "",
     "year": 2027
   },
@@ -6088,33 +6077,33 @@
   },
   {
     "name": "2027 中興新村半程馬拉松",
-    "link": "https://lohasnet.tw/#/event",
-    "date_raw": "05/23 日",
+    "link": "https://lohasnet.tw/ChungHsingVillage2027/",
+    "date_raw": "05/23 日 06:00",
     "month": 5,
     "day": 23,
     "weekday": "日",
-    "start_time": "",
+    "start_time": "06:00",
     "location": "南投縣南投市中興會堂",
     "region": "南投縣",
     "distances": [
       {
         "label": "21K",
-        "fee": null,
+        "fee": 1200,
         "limit": null
       },
       {
         "label": "10K",
-        "fee": null,
+        "fee": 1050,
         "limit": null
       },
       {
         "label": "5K",
-        "fee": null,
+        "fee": 900,
         "limit": null
       },
       {
         "label": "3K",
-        "fee": null,
+        "fee": 850,
         "limit": null
       }
     ],
@@ -6125,11 +6114,11 @@
     ],
     "max_km": 21.0,
     "organizer": "雲林縣三鐵運動協會",
-    "status": "",
-    "status_raw": "",
+    "status": "12月15日 ~ 3月31日",
+    "status_raw": "12月15日 ~ 3月31日",
     "reg_state": "upcoming",
     "is_past": false,
-    "is_new": false,
+    "is_new": true,
     "month_tag": "",
     "year": 2027
   },
@@ -6177,7 +6166,7 @@
     "status_raw": "11月27日 ~ 4月23日",
     "reg_state": "closed",
     "is_past": false,
-    "is_new": true,
+    "is_new": false,
     "month_tag": "",
     "year": 2027
   },
