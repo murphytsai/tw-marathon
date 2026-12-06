@@ -295,7 +295,7 @@
     "status": "",
     "status_raw": "",
     "reg_state": "upcoming",
-    "is_past": false,
+    "is_past": true,
     "is_new": false,
     "month_tag": "",
     "year": 2026
@@ -337,7 +337,7 @@
     "status": "已截止",
     "status_raw": "已截止",
     "reg_state": "closed",
-    "is_past": false,
+    "is_past": true,
     "is_new": false,
     "month_tag": "",
     "year": 2026
@@ -367,7 +367,7 @@
     "status": "已截止",
     "status_raw": "已截止",
     "reg_state": "closed",
-    "is_past": false,
+    "is_past": true,
     "is_new": false,
     "month_tag": "",
     "year": 2026
@@ -414,7 +414,7 @@
     "status": "已截止",
     "status_raw": "已截止",
     "reg_state": "closed",
-    "is_past": false,
+    "is_past": true,
     "is_new": false,
     "month_tag": "",
     "year": 2026
@@ -462,7 +462,7 @@
     "status": "已截止",
     "status_raw": "已截止",
     "reg_state": "closed",
-    "is_past": false,
+    "is_past": true,
     "is_new": false,
     "month_tag": "",
     "year": 2026
@@ -504,7 +504,7 @@
     "status": "",
     "status_raw": "",
     "reg_state": "upcoming",
-    "is_past": false,
+    "is_past": true,
     "is_new": false,
     "month_tag": "",
     "year": 2026
@@ -557,7 +557,7 @@
     "status": "已截止",
     "status_raw": "已截止",
     "reg_state": "closed",
-    "is_past": false,
+    "is_past": true,
     "is_new": false,
     "month_tag": "",
     "year": 2026
@@ -599,7 +599,7 @@
     "status": "已截止",
     "status_raw": "已截止",
     "reg_state": "closed",
-    "is_past": false,
+    "is_past": true,
     "is_new": false,
     "month_tag": "",
     "year": 2026
@@ -647,7 +647,7 @@
     "status": "已截止",
     "status_raw": "已截止",
     "reg_state": "closed",
-    "is_past": false,
+    "is_past": true,
     "is_new": false,
     "month_tag": "",
     "year": 2026
@@ -683,7 +683,7 @@
     "status": "已截止",
     "status_raw": "已截止",
     "reg_state": "closed",
-    "is_past": false,
+    "is_past": true,
     "is_new": false,
     "month_tag": "",
     "year": 2026
@@ -1766,9 +1766,9 @@
     ],
     "max_km": 48.6,
     "organizer": "臺灣鄉鎮之美公益協會",
-    "status": "8月06日 ~ 12月05日 (最後一天)",
-    "status_raw": "8月06日 ~ 12月05日 (最後一天)",
-    "reg_state": "open",
+    "status": "已截止",
+    "status_raw": "已截止",
+    "reg_state": "closed",
     "is_past": false,
     "is_new": false,
     "month_tag": "",
@@ -2523,8 +2523,8 @@
     ],
     "max_km": 42.195,
     "organizer": "影流文創有限公司",
-    "status": "9月12日 ~ 12月06日 (最後二天)",
-    "status_raw": "9月12日 ~ 12月06日 (最後二天)",
+    "status": "9月12日 ~ 12月06日 (最後一天)",
+    "status_raw": "9月12日 ~ 12月06日 (最後一天)",
     "reg_state": "open",
     "is_past": false,
     "is_new": false,
@@ -2660,8 +2660,8 @@
     ],
     "max_km": 21.0,
     "organizer": "鉑金運動行銷有限公司",
-    "status": "8月26日 ~ 12月06日 (最後二天)",
-    "status_raw": "8月26日 ~ 12月06日 (最後二天)",
+    "status": "8月26日 ~ 12月06日 (最後一天)",
+    "status_raw": "8月26日 ~ 12月06日 (最後一天)",
     "reg_state": "open",
     "is_past": false,
     "is_new": false,
@@ -4068,48 +4068,6 @@
     "year": 2027
   },
   {
-    "name": "2027 花蓮太平洋浪花半程馬拉松",
-    "link": "https://irunner.biji.co/eastcoast2027",
-    "date_raw": "03/13 六",
-    "month": 3,
-    "day": 13,
-    "weekday": "六",
-    "start_time": "",
-    "location": "花蓮縣壽豐鄉海洋公園前",
-    "region": "花蓮縣",
-    "distances": [
-      {
-        "label": "21K",
-        "fee": null,
-        "limit": null
-      },
-      {
-        "label": "12K",
-        "fee": null,
-        "limit": null
-      },
-      {
-        "label": "6K",
-        "fee": null,
-        "limit": null
-      }
-    ],
-    "categories": [
-      "10K+",
-      "休閒",
-      "半馬"
-    ],
-    "max_km": 21.0,
-    "organizer": "花蓮縣體育會",
-    "status": "12月07日 ~ 1月31日",
-    "status_raw": "12月07日 ~ 1月31日",
-    "reg_state": "upcoming",
-    "is_past": false,
-    "is_new": true,
-    "month_tag": "",
-    "year": 2027
-  },
-  {
     "name": "2027 第16屆南橫(霧鹿峽谷)超級馬拉松",
     "link": "https://bao-ming.com/eb/content/7159#33422",
     "date_raw": "03/13 六 05:00",
@@ -4152,6 +4110,48 @@
     "reg_state": "open",
     "is_past": false,
     "is_new": false,
+    "month_tag": "",
+    "year": 2027
+  },
+  {
+    "name": "2027 花蓮太平洋浪花半程馬拉松",
+    "link": "https://irunner.biji.co/eastcoast2027",
+    "date_raw": "03/13 六 06:20",
+    "month": 3,
+    "day": 13,
+    "weekday": "六",
+    "start_time": "06:20",
+    "location": "花蓮縣壽豐鄉海洋公園前",
+    "region": "花蓮縣",
+    "distances": [
+      {
+        "label": "21K",
+        "fee": 1300,
+        "limit": 2000
+      },
+      {
+        "label": "12K",
+        "fee": 1200,
+        "limit": 1500
+      },
+      {
+        "label": "6K",
+        "fee": 1000,
+        "limit": 1500
+      }
+    ],
+    "categories": [
+      "10K+",
+      "休閒",
+      "半馬"
+    ],
+    "max_km": 21.0,
+    "organizer": "花蓮縣體育會",
+    "status": "12月07日 ~ 1月31日",
+    "status_raw": "12月07日 ~ 1月31日",
+    "reg_state": "upcoming",
+    "is_past": false,
+    "is_new": true,
     "month_tag": "",
     "year": 2027
   },
@@ -6555,7 +6555,7 @@
     "status_raw": "",
     "reg_state": "upcoming",
     "is_past": false,
-    "is_new": true,
+    "is_new": false,
     "month_tag": "",
     "year": 2027
   }
