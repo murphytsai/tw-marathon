@@ -1321,9 +1321,9 @@
     ],
     "max_km": 5.0,
     "organizer": "捷迅股份有限公司",
-    "status": "12月07日 ~ 12月13日",
-    "status_raw": "12月07日 ~ 12月13日",
-    "reg_state": "upcoming",
+    "status": "12月07日 ~ 12月13日 (最後一週)",
+    "status_raw": "12月07日 ~ 12月13日 (最後一週)",
+    "reg_state": "open",
     "is_past": false,
     "is_new": false,
     "month_tag": "",
@@ -2523,9 +2523,9 @@
     ],
     "max_km": 42.195,
     "organizer": "影流文創有限公司",
-    "status": "9月12日 ~ 12月06日 (最後一天)",
-    "status_raw": "9月12日 ~ 12月06日 (最後一天)",
-    "reg_state": "open",
+    "status": "已截止",
+    "status_raw": "已截止",
+    "reg_state": "closed",
     "is_past": false,
     "is_new": false,
     "month_tag": "",
@@ -2660,9 +2660,9 @@
     ],
     "max_km": 21.0,
     "organizer": "鉑金運動行銷有限公司",
-    "status": "8月26日 ~ 12月06日 (最後一天)",
-    "status_raw": "8月26日 ~ 12月06日 (最後一天)",
-    "reg_state": "open",
+    "status": "已截止",
+    "status_raw": "已截止",
+    "reg_state": "closed",
     "is_past": false,
     "is_new": false,
     "month_tag": "",
@@ -3401,7 +3401,7 @@
     "status_raw": "10月01日 ~ 12月14日",
     "reg_state": "open",
     "is_past": false,
-    "is_new": true,
+    "is_new": false,
     "month_tag": "",
     "year": 2027
   },
@@ -4149,7 +4149,7 @@
     "organizer": "花蓮縣體育會",
     "status": "12月07日 ~ 1月31日",
     "status_raw": "12月07日 ~ 1月31日",
-    "reg_state": "upcoming",
+    "reg_state": "closed",
     "is_past": false,
     "is_new": true,
     "month_tag": "",
@@ -4471,7 +4471,7 @@
     "year": 2027
   },
   {
-    "name": "2027東海大學故事盃馬拉松",
+    "name": "2027 東海大學故事盃馬拉松",
     "link": "https://www.focusline.com.tw/270327JA/?promo=taipeimarathon",
     "date_raw": "03/20 六 07:00",
     "month": 3,
@@ -5564,6 +5564,53 @@
     "year": 2027
   },
   {
+    "name": "SKY HUNTER 奇岩連峰越野挑戰賽",
+    "link": "https://bao-ming.com/eb/content/7251#34676",
+    "date_raw": "04/11 日 07:00",
+    "month": 4,
+    "day": 11,
+    "weekday": "日",
+    "start_time": "07:00",
+    "location": "臺北市北投區國立陽明交通⼤學陽明校區",
+    "region": "臺北市",
+    "distances": [
+      {
+        "label": "30K",
+        "fee": null,
+        "limit": 300
+      },
+      {
+        "label": "13K",
+        "fee": null,
+        "limit": 300
+      },
+      {
+        "label": "6K",
+        "fee": null,
+        "limit": 300
+      },
+      {
+        "label": "3K",
+        "fee": null,
+        "limit": 100
+      }
+    ],
+    "categories": [
+      "10K+",
+      "休閒",
+      "半馬"
+    ],
+    "max_km": 30.0,
+    "organizer": "中華⺠國越野跑協會",
+    "status": "~ 3月02日",
+    "status_raw": "~ 3月02日",
+    "reg_state": "closed",
+    "is_past": false,
+    "is_new": true,
+    "month_tag": "",
+    "year": 2027
+  },
+  {
     "name": "2027 第二屆員山烤雞馬拉松",
     "link": "",
     "date_raw": "04/17 六",
@@ -5882,10 +5929,30 @@
     "start_time": "",
     "location": "臺南市安南區普法道濟寺",
     "region": "臺南市",
-    "distances": [],
-    "categories": [],
-    "max_km": 0,
-    "organizer": "普法道濟寺",
+    "distances": [
+      {
+        "label": "21K",
+        "fee": null,
+        "limit": null
+      },
+      {
+        "label": "10K",
+        "fee": null,
+        "limit": null
+      },
+      {
+        "label": "5K",
+        "fee": null,
+        "limit": null
+      }
+    ],
+    "categories": [
+      "10K+",
+      "休閒",
+      "半馬"
+    ],
+    "max_km": 21.0,
+    "organizer": "臺南市早起鳥路跑恊會",
     "status": "",
     "status_raw": "",
     "reg_state": "upcoming",
