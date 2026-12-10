@@ -632,8 +632,8 @@
     ],
     "max_km": 5.0,
     "organizer": "捷迅股份有限公司",
-    "status": "12月07日 ~ 12月13日 (最後一週)",
-    "status_raw": "12月07日 ~ 12月13日 (最後一週)",
+    "status": "12月07日 ~ 12月13日 (最後三天)",
+    "status_raw": "12月07日 ~ 12月13日 (最後三天)",
     "reg_state": "open",
     "is_past": false,
     "is_new": false,
@@ -1339,8 +1339,8 @@
     ],
     "max_km": 42.195,
     "organizer": "國立虎尾科技大學體育室",
-    "status": "~ 12月17日",
-    "status_raw": "~ 12月17日",
+    "status": "~ 12月17日 (最後一週)",
+    "status_raw": "~ 12月17日 (最後一週)",
     "reg_state": "open",
     "is_past": false,
     "is_new": false,
@@ -1910,7 +1910,7 @@
     "status_raw": "已截止",
     "reg_state": "closed",
     "is_past": false,
-    "is_new": true,
+    "is_new": false,
     "month_tag": "",
     "year": 2027
   },
@@ -2450,11 +2450,11 @@
     ],
     "max_km": 42.195,
     "organizer": "南投縣仁愛鄉公所",
-    "status": "已截止",
-    "status_raw": "已截止",
-    "reg_state": "closed",
+    "status": "~ 12月31日",
+    "status_raw": "~ 12月31日",
+    "reg_state": "open",
     "is_past": false,
-    "is_new": false,
+    "is_new": true,
     "month_tag": "",
     "year": 2027
   },
@@ -2642,8 +2642,8 @@
     ],
     "max_km": 42.195,
     "organizer": "大雅中央獅子會/大雅永興宮",
-    "status": "10月01日 ~ 12月14日 (最後一週)",
-    "status_raw": "10月01日 ~ 12月14日 (最後一週)",
+    "status": "10月01日 ~ 12月14日 (最後四天)",
+    "status_raw": "10月01日 ~ 12月14日 (最後四天)",
     "reg_state": "open",
     "is_past": false,
     "is_new": false,
@@ -3789,7 +3789,7 @@
     "status_raw": "10月18日 ~ 12月20日",
     "reg_state": "open",
     "is_past": false,
-    "is_new": true,
+    "is_new": false,
     "month_tag": "",
     "year": 2027
   },
@@ -4040,6 +4040,48 @@
     "reg_state": "upcoming",
     "is_past": false,
     "is_new": false,
+    "month_tag": "",
+    "year": 2027
+  },
+  {
+    "name": "2027 ZEPRO RUN 全國半程馬拉松 - 桃園場",
+    "link": "https://ctrun.tw/ZP270321",
+    "date_raw": "03/21 日 06:00",
+    "month": 3,
+    "day": 21,
+    "weekday": "日",
+    "start_time": "06:00",
+    "location": "桃園市大溪區石門水庫南苑停車場",
+    "region": "桃園市",
+    "distances": [
+      {
+        "label": "21K",
+        "fee": null,
+        "limit": null
+      },
+      {
+        "label": "10K",
+        "fee": null,
+        "limit": null
+      },
+      {
+        "label": "3.5K",
+        "fee": null,
+        "limit": null
+      }
+    ],
+    "categories": [
+      "10K+",
+      "休閒",
+      "半馬"
+    ],
+    "max_km": 21.0,
+    "organizer": "全統運動用品股份有限公司",
+    "status": "12月10日 ~ 1月14日",
+    "status_raw": "12月10日 ~ 1月14日",
+    "reg_state": "closed",
+    "is_past": false,
+    "is_new": true,
     "month_tag": "",
     "year": 2027
   },
@@ -4555,24 +4597,49 @@
     "year": 2027
   },
   {
-    "name": "2027 中山香香生活節",
-    "link": "",
-    "date_raw": "04/03 六",
+    "name": "2027 宜蘭中山香香節",
+    "link": "https://bao-ming.com/eb/content/7192#34100",
+    "date_raw": "04/03 六 06:30",
     "month": 4,
     "day": 3,
     "weekday": "六",
-    "start_time": "",
-    "location": "",
-    "region": "其他",
-    "distances": [],
-    "categories": [],
-    "max_km": 0,
-    "organizer": "",
-    "status": "",
-    "status_raw": "",
-    "reg_state": "upcoming",
+    "start_time": "06:30",
+    "location": "宜蘭縣冬山鄉順安國小中山分校",
+    "region": "宜蘭縣",
+    "distances": [
+      {
+        "label": "21K",
+        "fee": 1190,
+        "limit": 500
+      },
+      {
+        "label": "12K",
+        "fee": 1090,
+        "limit": 500
+      },
+      {
+        "label": "6K",
+        "fee": 990,
+        "limit": 500
+      },
+      {
+        "label": "2.5K",
+        "fee": 350,
+        "limit": 200
+      }
+    ],
+    "categories": [
+      "10K+",
+      "休閒",
+      "半馬"
+    ],
+    "max_km": 21.0,
+    "organizer": "宜蘭縣冬山鄉中山社區發展協會",
+    "status": "~ 2月17日",
+    "status_raw": "~ 2月17日",
+    "reg_state": "closed",
     "is_past": false,
-    "is_new": false,
+    "is_new": true,
     "month_tag": "4月",
     "year": 2027
   },
@@ -4762,7 +4829,7 @@
     "status_raw": "12月03日 ~ 1月19日",
     "reg_state": "closed",
     "is_past": false,
-    "is_new": true,
+    "is_new": false,
     "month_tag": "",
     "year": 2027
   },
@@ -4919,6 +4986,48 @@
     "reg_state": "closed",
     "is_past": false,
     "is_new": false,
+    "month_tag": "",
+    "year": 2027
+  },
+  {
+    "name": "2027 ZEPRO RUN 全國半程馬拉松 - 高雄場",
+    "link": "https://ctrun.tw/ZP0411",
+    "date_raw": "04/11 日 06:00",
+    "month": 4,
+    "day": 11,
+    "weekday": "日",
+    "start_time": "06:00",
+    "location": "高雄市前鎮區時代大道",
+    "region": "高雄市",
+    "distances": [
+      {
+        "label": "21K",
+        "fee": null,
+        "limit": null
+      },
+      {
+        "label": "10K",
+        "fee": null,
+        "limit": null
+      },
+      {
+        "label": "4K",
+        "fee": null,
+        "limit": null
+      }
+    ],
+    "categories": [
+      "10K+",
+      "休閒",
+      "半馬"
+    ],
+    "max_km": 21.0,
+    "organizer": "全統運動用品股份有限公司",
+    "status": "12月11日 ~ 1月14日",
+    "status_raw": "12月11日 ~ 1月14日",
+    "reg_state": "closed",
+    "is_past": false,
+    "is_new": true,
     "month_tag": "",
     "year": 2027
   },
@@ -5098,6 +5207,63 @@
     "reg_state": "upcoming",
     "is_past": false,
     "is_new": false,
+    "month_tag": "",
+    "year": 2027
+  },
+  {
+    "name": "116 年臺中市體育總會理事長盃北區路跑嘉年華",
+    "link": "https://bao-ming.com/eb/content/7286#34796",
+    "date_raw": "04/17 六 06:00",
+    "month": 4,
+    "day": 17,
+    "weekday": "六",
+    "start_time": "06:00",
+    "location": "臺中市北屯區廍子公園",
+    "region": "臺中市",
+    "distances": [
+      {
+        "label": "51K",
+        "fee": 1200,
+        "limit": 50
+      },
+      {
+        "label": "43K",
+        "fee": 1150,
+        "limit": 400
+      },
+      {
+        "label": "34K",
+        "fee": 1100,
+        "limit": 50
+      },
+      {
+        "label": "21.8K",
+        "fee": 900,
+        "limit": 200
+      },
+      {
+        "label": "9K",
+        "fee": 700,
+        "limit": 100
+      },
+      {
+        "label": "4.8K",
+        "fee": 500,
+        "limit": 100
+      }
+    ],
+    "categories": [
+      "休閒",
+      "全馬",
+      "半馬"
+    ],
+    "max_km": 51.0,
+    "organizer": "臺中市體育總會/臺中市北區體育會",
+    "status": "12月08日 ~ 3月27日",
+    "status_raw": "12月08日 ~ 3月27日",
+    "reg_state": "closed",
+    "is_past": false,
+    "is_new": true,
     "month_tag": "",
     "year": 2027
   },
