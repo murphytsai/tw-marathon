@@ -510,7 +510,7 @@
     "status_raw": "已截止",
     "reg_state": "closed",
     "is_past": false,
-    "is_new": true,
+    "is_new": false,
     "month_tag": "",
     "year": 2026
   },
@@ -632,8 +632,8 @@
     ],
     "max_km": 5.0,
     "organizer": "捷迅股份有限公司",
-    "status": "12月07日 ~ 12月13日 (最後三天)",
-    "status_raw": "12月07日 ~ 12月13日 (最後三天)",
+    "status": "12月07日 ~ 12月13日 (最後二天)",
+    "status_raw": "12月07日 ~ 12月13日 (最後二天)",
     "reg_state": "open",
     "is_past": false,
     "is_new": false,
@@ -719,7 +719,7 @@
     "status_raw": "已截止",
     "reg_state": "closed",
     "is_past": false,
-    "is_new": false,
+    "is_new": true,
     "month_tag": "",
     "year": 2026
   },
@@ -2308,8 +2308,8 @@
     ],
     "max_km": 42.195,
     "organizer": "光圈整合行銷有限公司/東成醬油",
-    "status": "8月12日 ~ 12月15日 (最後一週)",
-    "status_raw": "8月12日 ~ 12月15日 (最後一週)",
+    "status": "8月12日 ~ 12月15日 (最後四天)",
+    "status_raw": "8月12日 ~ 12月15日 (最後四天)",
     "reg_state": "open",
     "is_past": false,
     "is_new": false,
@@ -2354,7 +2354,7 @@
     "status_raw": "12月05日 ~ 1月15日",
     "reg_state": "closed",
     "is_past": false,
-    "is_new": true,
+    "is_new": false,
     "month_tag": "2月",
     "year": 2027
   },
@@ -2642,8 +2642,8 @@
     ],
     "max_km": 42.195,
     "organizer": "大雅中央獅子會/大雅永興宮",
-    "status": "10月01日 ~ 12月14日 (最後四天)",
-    "status_raw": "10月01日 ~ 12月14日 (最後四天)",
+    "status": "10月01日 ~ 12月14日 (最後三天)",
+    "status_raw": "10月01日 ~ 12月14日 (最後三天)",
     "reg_state": "open",
     "is_past": false,
     "is_new": false,
@@ -3279,7 +3279,7 @@
     "status_raw": "11月18日 ~ 2月10日",
     "reg_state": "closed",
     "is_past": false,
-    "is_new": true,
+    "is_new": false,
     "month_tag": "",
     "year": 2027
   },
@@ -3476,8 +3476,8 @@
     ],
     "max_km": 100.0,
     "organizer": "關山鎮公所/南橫超級馬拉松俱樂部",
-    "status": "7月27日 ~ 12月15日 (最後一週)",
-    "status_raw": "7月27日 ~ 12月15日 (最後一週)",
+    "status": "7月27日 ~ 12月15日 (最後四天)",
+    "status_raw": "7月27日 ~ 12月15日 (最後四天)",
     "reg_state": "open",
     "is_past": false,
     "is_new": false,
@@ -4778,11 +4778,11 @@
     ],
     "max_km": 42.195,
     "organizer": "宜蘭縣政府/杏輝醫藥集團",
-    "status": "11月02日 ~ 12月15日 (最後一週)",
-    "status_raw": "11月02日 ~ 12月15日 (最後一週)",
+    "status": "11月02日 ~ 12月23日",
+    "status_raw": "11月02日 ~ 12月23日",
     "reg_state": "open",
     "is_past": false,
-    "is_new": false,
+    "is_new": true,
     "month_tag": "",
     "year": 2027
   },
@@ -5614,6 +5614,47 @@
     "year": 2027
   },
   {
+    "name": "2027 年第三屆Rise媽祖祈福路跑-鹿港場",
+    "link": "https://www.focusline.com.tw/270509KA",
+    "date_raw": "05/09 日 07:00",
+    "month": 5,
+    "day": 9,
+    "weekday": "日",
+    "start_time": "07:00",
+    "location": "彰化縣鹿港鎮華宿濱海館",
+    "region": "彰化縣",
+    "distances": [
+      {
+        "label": "15K",
+        "fee": 1000,
+        "limit": 300
+      },
+      {
+        "label": "10K",
+        "fee": 900,
+        "limit": 300
+      },
+      {
+        "label": "5K",
+        "fee": 800,
+        "limit": 400
+      }
+    ],
+    "categories": [
+      "10K+",
+      "休閒"
+    ],
+    "max_km": 15.0,
+    "organizer": "Rise創意活動企劃/中華民國運動指導員推廣協會",
+    "status": "12月11日 ~ 3月31日",
+    "status_raw": "12月11日 ~ 3月31日",
+    "reg_state": "closed",
+    "is_past": false,
+    "is_new": true,
+    "month_tag": "",
+    "year": 2027
+  },
+  {
     "name": "2027 第二屆冬山河馬拉松",
     "link": "",
     "date_raw": "05/15 六",
@@ -5752,7 +5793,7 @@
     "status_raw": "12月15日 ~ 3月31日",
     "reg_state": "upcoming",
     "is_past": false,
-    "is_new": true,
+    "is_new": false,
     "month_tag": "",
     "year": 2027
   },
