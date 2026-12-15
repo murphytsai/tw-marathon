@@ -1,256 +1,5 @@
 [
   {
-    "name": "2026 臺灣動感亞洲50",
-    "link": "https://actionasiaevents.com/zh/2026-taiwan-action-asia-50-shihmen-reservoir/",
-    "date_raw": "12/12 六 05:00",
-    "month": 12,
-    "day": 12,
-    "weekday": "六",
-    "start_time": "05:00",
-    "location": "桃園市大溪區石門水庫",
-    "region": "桃園市",
-    "distances": [
-      {
-        "label": "50K",
-        "fee": null,
-        "limit": null
-      },
-      {
-        "label": "26K",
-        "fee": null,
-        "limit": null
-      },
-      {
-        "label": "12K",
-        "fee": null,
-        "limit": null
-      }
-    ],
-    "categories": [
-      "10K+",
-      "全馬",
-      "半馬"
-    ],
-    "max_km": 50.0,
-    "organizer": "動感亞洲活動",
-    "status": "已截止",
-    "status_raw": "已截止",
-    "reg_state": "closed",
-    "is_past": true,
-    "is_new": false,
-    "month_tag": "12月",
-    "year": 2026
-  },
-  {
-    "name": "2026 清水馬拉松嘉年華",
-    "link": "https://lohasnet.tw/QingshuiCarnaval2026/",
-    "date_raw": "12/12 六 06:00",
-    "month": 12,
-    "day": 12,
-    "weekday": "六",
-    "start_time": "06:00",
-    "location": "臺中市清水區紫雲巖廣場",
-    "region": "臺中市",
-    "distances": [
-      {
-        "label": "42.195K",
-        "fee": null,
-        "limit": 1000
-      },
-      {
-        "label": "23K",
-        "fee": null,
-        "limit": 1000
-      },
-      {
-        "label": "12K",
-        "fee": null,
-        "limit": 1500
-      },
-      {
-        "label": "4K",
-        "fee": null,
-        "limit": 1500
-      }
-    ],
-    "categories": [
-      "10K+",
-      "休閒",
-      "全馬",
-      "半馬"
-    ],
-    "max_km": 42.195,
-    "organizer": "議長張清照服務處/清水紫雲巖管理委員會",
-    "status": "已截止",
-    "status_raw": "已截止",
-    "reg_state": "closed",
-    "is_past": true,
-    "is_new": true,
-    "month_tag": "",
-    "year": 2026
-  },
-  {
-    "name": "2026 礁溪溫泉馬拉松",
-    "link": "https://irunner.biji.co/2026jiaoxihotspring",
-    "date_raw": "12/12 六 06:20",
-    "month": 12,
-    "day": 12,
-    "weekday": "六",
-    "start_time": "06:20",
-    "location": "宜蘭縣礁溪鄉礁溪國小",
-    "region": "宜蘭縣",
-    "distances": [
-      {
-        "label": "42.195K",
-        "fee": null,
-        "limit": null
-      },
-      {
-        "label": "21K",
-        "fee": null,
-        "limit": null
-      },
-      {
-        "label": "10K",
-        "fee": null,
-        "limit": null
-      },
-      {
-        "label": "3K",
-        "fee": null,
-        "limit": null
-      }
-    ],
-    "categories": [
-      "10K+",
-      "休閒",
-      "全馬",
-      "半馬"
-    ],
-    "max_km": 42.195,
-    "organizer": "宜蘭縣礁溪鄉公所/宜蘭縣礁溪鄉民代表會",
-    "status": "已截止",
-    "status_raw": "已截止",
-    "reg_state": "closed",
-    "is_past": true,
-    "is_new": false,
-    "month_tag": "",
-    "year": 2026
-  },
-  {
-    "name": "2026 台糖公益路跑",
-    "link": "https://ctrun.tw/TSC1024",
-    "date_raw": "12/12 六 06:30",
-    "month": 12,
-    "day": 12,
-    "weekday": "六",
-    "start_time": "06:30",
-    "location": "臺南市柳營區尖山埤渡假村",
-    "region": "臺南市",
-    "distances": [
-      {
-        "label": "21K",
-        "fee": 900,
-        "limit": 700
-      },
-      {
-        "label": "11K",
-        "fee": 700,
-        "limit": 1100
-      },
-      {
-        "label": "3K",
-        "fee": 500,
-        "limit": 1200
-      }
-    ],
-    "categories": [
-      "10K+",
-      "休閒",
-      "半馬"
-    ],
-    "max_km": 21.0,
-    "organizer": "台灣糖業股份有限公司",
-    "status": "已截止",
-    "status_raw": "已截止",
-    "reg_state": "closed",
-    "is_past": true,
-    "is_new": false,
-    "month_tag": "",
-    "year": 2026
-  },
-  {
-    "name": "2026 義竹修緣禪寺-第三屆濟公盃路跑賽",
-    "link": "https://lohasnet.tw/YizhuJiGongRun2026/",
-    "date_raw": "12/12 六 07:00",
-    "month": 12,
-    "day": 12,
-    "weekday": "六",
-    "start_time": "07:00",
-    "location": "嘉義縣義竹修緣禪寺",
-    "region": "嘉義縣",
-    "distances": [
-      {
-        "label": "11K",
-        "fee": null,
-        "limit": null
-      },
-      {
-        "label": "5K",
-        "fee": null,
-        "limit": null
-      },
-      {
-        "label": "3.6K",
-        "fee": null,
-        "limit": null
-      }
-    ],
-    "categories": [
-      "10K+",
-      "休閒"
-    ],
-    "max_km": 11.0,
-    "organizer": "嘉義縣義竹修緣禪寺",
-    "status": "已截止",
-    "status_raw": "已截止",
-    "reg_state": "closed",
-    "is_past": true,
-    "is_new": false,
-    "month_tag": "",
-    "year": 2026
-  },
-  {
-    "name": "【傘耀十二，圓滿美濃】 2026 第 12 屆美濃馬拉松",
-    "link": "https://www.joinnow.com.tw/about.php?cnt_id=137&type=1",
-    "date_raw": "12/13 日 05:00",
-    "month": 12,
-    "day": 13,
-    "weekday": "日",
-    "start_time": "05:00",
-    "location": "高雄市美濃區龍肚小學",
-    "region": "高雄市",
-    "distances": [
-      {
-        "label": "45K",
-        "fee": 1600,
-        "limit": 300
-      }
-    ],
-    "categories": [
-      "全馬"
-    ],
-    "max_km": 45.0,
-    "organizer": "高雄市美濃超級馬拉松協會",
-    "status": "已截止",
-    "status_raw": "已截止",
-    "reg_state": "closed",
-    "is_past": true,
-    "is_new": false,
-    "month_tag": "",
-    "year": 2026
-  },
-  {
     "name": "2026 濁水溪紫金馬拉松-花城竹山站",
     "link": "https://fsurl.cc/261213HW/taipeimarathon",
     "date_raw": "12/13 日 05:30",
@@ -289,49 +38,7 @@
     "reg_state": "upcoming",
     "is_past": true,
     "is_new": false,
-    "month_tag": "",
-    "year": 2026
-  },
-  {
-    "name": "2026 高雄港都國際半程馬拉松",
-    "link": "https://ctrun.tw/MZ261213",
-    "date_raw": "12/13 日 06:00",
-    "month": 12,
-    "day": 13,
-    "weekday": "日",
-    "start_time": "06:00",
-    "location": "高雄市橋頭區橋頭公七公園",
-    "region": "高雄市",
-    "distances": [
-      {
-        "label": "21K",
-        "fee": 1280,
-        "limit": null
-      },
-      {
-        "label": "10K",
-        "fee": 1180,
-        "limit": null
-      },
-      {
-        "label": "3K",
-        "fee": 1080,
-        "limit": null
-      }
-    ],
-    "categories": [
-      "10K+",
-      "休閒",
-      "半馬"
-    ],
-    "max_km": 21.0,
-    "organizer": "全統運動用品股份有限公司",
-    "status": "已截止",
-    "status_raw": "已截止",
-    "reg_state": "closed",
-    "is_past": true,
-    "is_new": false,
-    "month_tag": "",
+    "month_tag": "12月",
     "year": 2026
   },
   {
@@ -383,6 +90,48 @@
     "year": 2026
   },
   {
+    "name": "2026 高雄港都國際半程馬拉松",
+    "link": "https://ctrun.tw/MZ261213",
+    "date_raw": "12/13 日 06:00",
+    "month": 12,
+    "day": 13,
+    "weekday": "日",
+    "start_time": "06:00",
+    "location": "高雄市橋頭區橋頭公七公園",
+    "region": "高雄市",
+    "distances": [
+      {
+        "label": "21K",
+        "fee": 1280,
+        "limit": null
+      },
+      {
+        "label": "10K",
+        "fee": 1180,
+        "limit": null
+      },
+      {
+        "label": "3K",
+        "fee": 1080,
+        "limit": null
+      }
+    ],
+    "categories": [
+      "10K+",
+      "休閒",
+      "半馬"
+    ],
+    "max_km": 21.0,
+    "organizer": "全統運動用品股份有限公司",
+    "status": "已截止",
+    "status_raw": "已截止",
+    "reg_state": "closed",
+    "is_past": true,
+    "is_new": false,
+    "month_tag": "",
+    "year": 2026
+  },
+  {
     "name": "2026 第一屆淡水河正念悠遊跑路跑賽",
     "link": "https://bao-ming.com/eb/content/7207#33858",
     "date_raw": "12/13 日 06:20",
@@ -410,54 +159,6 @@
     ],
     "max_km": 10.0,
     "organizer": "正念悠遊跑推廣團隊",
-    "status": "已截止",
-    "status_raw": "已截止",
-    "reg_state": "closed",
-    "is_past": true,
-    "is_new": false,
-    "month_tag": "",
-    "year": 2026
-  },
-  {
-    "name": "2026 通霄粉紅超跑馬拉松",
-    "link": "https://lohasnet.tw/Tongxiao2026/",
-    "date_raw": "12/13 日 06:30",
-    "month": 12,
-    "day": 13,
-    "weekday": "日",
-    "start_time": "06:30",
-    "location": "苗栗縣通霄鎮海水浴場",
-    "region": "苗栗縣",
-    "distances": [
-      {
-        "label": "42.195K",
-        "fee": 1400,
-        "limit": 1200
-      },
-      {
-        "label": "23K",
-        "fee": 1200,
-        "limit": 1900
-      },
-      {
-        "label": "12K",
-        "fee": 1000,
-        "limit": 1900
-      },
-      {
-        "label": "4.5K",
-        "fee": 800,
-        "limit": 1000
-      }
-    ],
-    "categories": [
-      "10K+",
-      "休閒",
-      "全馬",
-      "半馬"
-    ],
-    "max_km": 42.195,
-    "organizer": "苗栗縣通霄慢跑協會",
     "status": "已截止",
     "status_raw": "已截止",
     "reg_state": "closed",
@@ -506,6 +207,54 @@
     ],
     "max_km": 42.195,
     "organizer": "南投縣觀光產業聯盟協會",
+    "status": "已截止",
+    "status_raw": "已截止",
+    "reg_state": "closed",
+    "is_past": true,
+    "is_new": false,
+    "month_tag": "",
+    "year": 2026
+  },
+  {
+    "name": "2026 通霄粉紅超跑馬拉松",
+    "link": "https://lohasnet.tw/Tongxiao2026/",
+    "date_raw": "12/13 日 06:30",
+    "month": 12,
+    "day": 13,
+    "weekday": "日",
+    "start_time": "06:30",
+    "location": "苗栗縣通霄鎮海水浴場",
+    "region": "苗栗縣",
+    "distances": [
+      {
+        "label": "42.195K",
+        "fee": 1400,
+        "limit": 1200
+      },
+      {
+        "label": "23K",
+        "fee": 1200,
+        "limit": 1900
+      },
+      {
+        "label": "12K",
+        "fee": 1000,
+        "limit": 1900
+      },
+      {
+        "label": "4.5K",
+        "fee": 800,
+        "limit": 1000
+      }
+    ],
+    "categories": [
+      "10K+",
+      "休閒",
+      "全馬",
+      "半馬"
+    ],
+    "max_km": 42.195,
+    "organizer": "苗栗縣通霄慢跑協會",
     "status": "已截止",
     "status_raw": "已截止",
     "reg_state": "closed",
@@ -940,6 +689,42 @@
     "year": 2026
   },
   {
+    "name": "2026 臺北馬拉松",
+    "link": "https://www.taipeicitymarathon.com/",
+    "date_raw": "12/20 日 06:30",
+    "month": 12,
+    "day": 20,
+    "weekday": "日",
+    "start_time": "06:30",
+    "location": "臺北市信義區臺北市政府",
+    "region": "臺北市",
+    "distances": [
+      {
+        "label": "42.195K",
+        "fee": 2200,
+        "limit": 9000
+      },
+      {
+        "label": "21.0975K",
+        "fee": 1600,
+        "limit": 19000
+      }
+    ],
+    "categories": [
+      "全馬",
+      "半馬"
+    ],
+    "max_km": 42.195,
+    "organizer": "臺北市政府",
+    "status": "6月22日 ~",
+    "status_raw": "6月22日 ~",
+    "reg_state": "open",
+    "is_past": false,
+    "is_new": false,
+    "month_tag": "",
+    "year": 2026
+  },
+  {
     "name": "2026 南華30 南華盃-遇見Darling城堡馬拉松",
     "link": "https://lohasnet.tw/NanhuaMarathon2026/",
     "date_raw": "12/20 日 06:30",
@@ -987,42 +772,6 @@
     "status": "已截止",
     "status_raw": "已截止",
     "reg_state": "closed",
-    "is_past": false,
-    "is_new": false,
-    "month_tag": "",
-    "year": 2026
-  },
-  {
-    "name": "2026 臺北馬拉松",
-    "link": "https://www.taipeicitymarathon.com/",
-    "date_raw": "12/20 日 06:30",
-    "month": 12,
-    "day": 20,
-    "weekday": "日",
-    "start_time": "06:30",
-    "location": "臺北市信義區臺北市政府",
-    "region": "臺北市",
-    "distances": [
-      {
-        "label": "42.195K",
-        "fee": 2200,
-        "limit": 9000
-      },
-      {
-        "label": "21.0975K",
-        "fee": 1600,
-        "limit": 19000
-      }
-    ],
-    "categories": [
-      "全馬",
-      "半馬"
-    ],
-    "max_km": 42.195,
-    "organizer": "臺北市政府",
-    "status": "6月22日 ~",
-    "status_raw": "6月22日 ~",
-    "reg_state": "open",
     "is_past": false,
     "is_new": false,
     "month_tag": "",
@@ -1339,8 +1088,8 @@
     ],
     "max_km": 42.195,
     "organizer": "國立虎尾科技大學體育室",
-    "status": "~ 12月17日 (最後三天)",
-    "status_raw": "~ 12月17日 (最後三天)",
+    "status": "~ 12月17日 (最後二天)",
+    "status_raw": "~ 12月17日 (最後二天)",
     "reg_state": "open",
     "is_past": false,
     "is_new": false,
@@ -2059,8 +1808,8 @@
     ],
     "max_km": 63.0,
     "organizer": "社團法人中華民國超級馬拉松運動協會",
-    "status": "~ 12月22日",
-    "status_raw": "~ 12月22日",
+    "status": "~ 12月22日 (最後一週)",
+    "status_raw": "~ 12月22日 (最後一週)",
     "reg_state": "open",
     "is_past": false,
     "is_new": false,
@@ -2308,9 +2057,9 @@
     ],
     "max_km": 42.195,
     "organizer": "光圈整合行銷有限公司/東成醬油",
-    "status": "8月12日 ~ 12月15日 (最後一天)",
-    "status_raw": "8月12日 ~ 12月15日 (最後一天)",
-    "reg_state": "open",
+    "status": "已截止",
+    "status_raw": "已截止",
+    "reg_state": "closed",
     "is_past": false,
     "is_new": false,
     "month_tag": "",
@@ -2603,54 +2352,6 @@
     "year": 2027
   },
   {
-    "name": "2027 晨曦麥香-馳舞向前馬拉松",
-    "link": "https://lohasnet.tw/MaiXiang2027/",
-    "date_raw": "02/21 日 06:00",
-    "month": 2,
-    "day": 21,
-    "weekday": "日",
-    "start_time": "06:00",
-    "location": "臺中市大雅區大雅國小操場",
-    "region": "臺中市",
-    "distances": [
-      {
-        "label": "42.195K",
-        "fee": 1000,
-        "limit": 1500
-      },
-      {
-        "label": "21K",
-        "fee": 900,
-        "limit": 1500
-      },
-      {
-        "label": "12.2K",
-        "fee": 800,
-        "limit": 1500
-      },
-      {
-        "label": "5K",
-        "fee": 650,
-        "limit": 1500
-      }
-    ],
-    "categories": [
-      "10K+",
-      "休閒",
-      "全馬",
-      "半馬"
-    ],
-    "max_km": 42.195,
-    "organizer": "大雅中央獅子會/大雅永興宮",
-    "status": "已截止",
-    "status_raw": "已截止",
-    "reg_state": "closed",
-    "is_past": false,
-    "is_new": false,
-    "month_tag": "",
-    "year": 2027
-  },
-  {
     "name": "2027 府城英雄馬拉松",
     "link": "https://bao-ming.com/eb/content/7198#33792",
     "date_raw": "02/21 日 06:00",
@@ -2747,6 +2448,54 @@
     "year": 2027
   },
   {
+    "name": "2027 晨曦麥香-馳舞向前馬拉松",
+    "link": "https://lohasnet.tw/MaiXiang2027/",
+    "date_raw": "02/21 日 06:00",
+    "month": 2,
+    "day": 21,
+    "weekday": "日",
+    "start_time": "06:00",
+    "location": "臺中市大雅區大雅國小操場",
+    "region": "臺中市",
+    "distances": [
+      {
+        "label": "42.195K",
+        "fee": 1000,
+        "limit": 1500
+      },
+      {
+        "label": "21K",
+        "fee": 900,
+        "limit": 1500
+      },
+      {
+        "label": "12.2K",
+        "fee": 800,
+        "limit": 1500
+      },
+      {
+        "label": "5K",
+        "fee": 650,
+        "limit": 1500
+      }
+    ],
+    "categories": [
+      "10K+",
+      "休閒",
+      "全馬",
+      "半馬"
+    ],
+    "max_km": 42.195,
+    "organizer": "大雅中央獅子會/大雅永興宮",
+    "status": "已截止",
+    "status_raw": "已截止",
+    "reg_state": "closed",
+    "is_past": false,
+    "is_new": false,
+    "month_tag": "",
+    "year": 2027
+  },
+  {
     "name": "2027 五結走尪路跑嘉年華",
     "link": "https://bao-ming.com/eb/content/7250#34368",
     "date_raw": "02/21 日 06:30",
@@ -2819,36 +2568,6 @@
     "year": 2027
   },
   {
-    "name": "2027 臺北長跑扶輪社長明賞超馬盃50公里挑戰賽",
-    "link": "https://bao-ming.com/eb/content/7236#34258",
-    "date_raw": "02/27 六 06:00",
-    "month": 2,
-    "day": 27,
-    "weekday": "六",
-    "start_time": "06:00",
-    "location": "臺北市松山區臺北田徑場",
-    "region": "臺北市",
-    "distances": [
-      {
-        "label": "50K",
-        "fee": 2000,
-        "limit": 100
-      }
-    ],
-    "categories": [
-      "全馬"
-    ],
-    "max_km": 50.0,
-    "organizer": "臺北長跑扶輪社/長明賞",
-    "status": "10月15日 ~ 12月31日",
-    "status_raw": "10月15日 ~ 12月31日",
-    "reg_state": "open",
-    "is_past": false,
-    "is_new": false,
-    "month_tag": "",
-    "year": 2027
-  },
-  {
     "name": "2027 耀動高樹六堆騰飛馬拉松",
     "link": "https://www.joinnow.com.tw/about.php?cnt_id=154&type=1",
     "date_raw": "02/27 六 06:00",
@@ -2890,6 +2609,36 @@
     "organizer": "高樹鄉公所",
     "status": "11月15日 ~ 12月31日",
     "status_raw": "11月15日 ~ 12月31日",
+    "reg_state": "open",
+    "is_past": false,
+    "is_new": false,
+    "month_tag": "",
+    "year": 2027
+  },
+  {
+    "name": "2027 臺北長跑扶輪社長明賞超馬盃50公里挑戰賽",
+    "link": "https://bao-ming.com/eb/content/7236#34258",
+    "date_raw": "02/27 六 06:00",
+    "month": 2,
+    "day": 27,
+    "weekday": "六",
+    "start_time": "06:00",
+    "location": "臺北市松山區臺北田徑場",
+    "region": "臺北市",
+    "distances": [
+      {
+        "label": "50K",
+        "fee": 2000,
+        "limit": 100
+      }
+    ],
+    "categories": [
+      "全馬"
+    ],
+    "max_km": 50.0,
+    "organizer": "臺北長跑扶輪社/長明賞",
+    "status": "10月15日 ~ 12月31日",
+    "status_raw": "10月15日 ~ 12月31日",
     "reg_state": "open",
     "is_past": false,
     "is_new": false,
@@ -3242,48 +2991,6 @@
     "year": 2027
   },
   {
-    "name": "2027 晚崙西亞東河馬拉松",
-    "link": "https://bao-ming.com/eb/content/7260#34518",
-    "date_raw": "03/07 日 06:00",
-    "month": 3,
-    "day": 7,
-    "weekday": "日",
-    "start_time": "06:00",
-    "location": "臺東縣東河鄉東河國小",
-    "region": "臺東縣",
-    "distances": [
-      {
-        "label": "42.195K",
-        "fee": 1400,
-        "limit": 500
-      },
-      {
-        "label": "21K",
-        "fee": 1250,
-        "limit": 500
-      },
-      {
-        "label": "8K",
-        "fee": 1100,
-        "limit": 500
-      }
-    ],
-    "categories": [
-      "休閒",
-      "全馬",
-      "半馬"
-    ],
-    "max_km": 42.195,
-    "organizer": "臺東縣東河鄉公所",
-    "status": "11月18日 ~ 2月10日",
-    "status_raw": "11月18日 ~ 2月10日",
-    "reg_state": "closed",
-    "is_past": false,
-    "is_new": false,
-    "month_tag": "",
-    "year": 2027
-  },
-  {
     "name": "2027 ZEPRO RUN 全國半程馬拉松 - 新北場",
     "link": "https://ctrun.tw/ZP2737",
     "date_raw": "03/07 日 06:00",
@@ -3320,6 +3027,48 @@
     "status": "11月17日 ~ 12月23日",
     "status_raw": "11月17日 ~ 12月23日",
     "reg_state": "open",
+    "is_past": false,
+    "is_new": false,
+    "month_tag": "",
+    "year": 2027
+  },
+  {
+    "name": "2027 晚崙西亞東河馬拉松",
+    "link": "https://bao-ming.com/eb/content/7260#34518",
+    "date_raw": "03/07 日 06:00",
+    "month": 3,
+    "day": 7,
+    "weekday": "日",
+    "start_time": "06:00",
+    "location": "臺東縣東河鄉東河國小",
+    "region": "臺東縣",
+    "distances": [
+      {
+        "label": "42.195K",
+        "fee": 1400,
+        "limit": 500
+      },
+      {
+        "label": "21K",
+        "fee": 1250,
+        "limit": 500
+      },
+      {
+        "label": "8K",
+        "fee": 1100,
+        "limit": 500
+      }
+    ],
+    "categories": [
+      "休閒",
+      "全馬",
+      "半馬"
+    ],
+    "max_km": 42.195,
+    "organizer": "臺東縣東河鄉公所",
+    "status": "11月18日 ~ 2月10日",
+    "status_raw": "11月18日 ~ 2月10日",
+    "reg_state": "closed",
     "is_past": false,
     "is_new": false,
     "month_tag": "",
@@ -3476,9 +3225,9 @@
     ],
     "max_km": 100.0,
     "organizer": "關山鎮公所/南橫超級馬拉松俱樂部",
-    "status": "7月27日 ~ 12月15日 (最後一天)",
-    "status_raw": "7月27日 ~ 12月15日 (最後一天)",
-    "reg_state": "open",
+    "status": "已截止",
+    "status_raw": "已截止",
+    "reg_state": "closed",
     "is_past": false,
     "is_new": false,
     "month_tag": "",
@@ -3824,6 +3573,47 @@
     "year": 2027
   },
   {
+    "name": "2027 東海大學故事盃馬拉松",
+    "link": "https://www.focusline.com.tw/270327JA/?promo=taipeimarathon",
+    "date_raw": "03/20 六 07:00",
+    "month": 3,
+    "day": 20,
+    "weekday": "六",
+    "start_time": "07:00",
+    "location": "臺中市西屯區東海大學東海湖東側草坪",
+    "region": "臺中市",
+    "distances": [
+      {
+        "label": "21K",
+        "fee": 900,
+        "limit": null
+      },
+      {
+        "label": "8.4K",
+        "fee": 850,
+        "limit": null
+      },
+      {
+        "label": "4.2K",
+        "fee": 750,
+        "limit": null
+      }
+    ],
+    "categories": [
+      "休閒",
+      "半馬"
+    ],
+    "max_km": 21.0,
+    "organizer": "東海大學臺中校友會",
+    "status": "~ 1月31日",
+    "status_raw": "~ 1月31日",
+    "reg_state": "closed",
+    "is_past": false,
+    "is_new": false,
+    "month_tag": "",
+    "year": 2027
+  },
+  {
     "name": "第十一屆馬祖北竿硬地超級馬拉松",
     "link": "https://ctrun.tw/BG0320",
     "date_raw": "03/20 六 07:00",
@@ -3867,45 +3657,46 @@
     "status_raw": "11月24日 ~ 12月24日",
     "reg_state": "open",
     "is_past": false,
-    "is_new": true,
+    "is_new": false,
     "month_tag": "",
     "year": 2027
   },
   {
-    "name": "2027 東海大學故事盃馬拉松",
-    "link": "https://www.focusline.com.tw/270327JA/?promo=taipeimarathon",
-    "date_raw": "03/20 六 07:00",
+    "name": "2027 ZEPRO RUN 全國半程馬拉松 - 桃園場",
+    "link": "https://ctrun.tw/ZP270321",
+    "date_raw": "03/21 日 06:00",
     "month": 3,
-    "day": 20,
-    "weekday": "六",
-    "start_time": "07:00",
-    "location": "臺中市西屯區東海大學東海湖東側草坪",
-    "region": "臺中市",
+    "day": 21,
+    "weekday": "日",
+    "start_time": "06:00",
+    "location": "桃園市大溪區石門水庫南苑停車場",
+    "region": "桃園市",
     "distances": [
       {
         "label": "21K",
-        "fee": 900,
+        "fee": null,
         "limit": null
       },
       {
-        "label": "8.4K",
-        "fee": 850,
+        "label": "10K",
+        "fee": null,
         "limit": null
       },
       {
-        "label": "4.2K",
-        "fee": 750,
+        "label": "3.5K",
+        "fee": null,
         "limit": null
       }
     ],
     "categories": [
+      "10K+",
       "休閒",
       "半馬"
     ],
     "max_km": 21.0,
-    "organizer": "東海大學臺中校友會",
-    "status": "~ 1月31日",
-    "status_raw": "~ 1月31日",
+    "organizer": "全統運動用品股份有限公司",
+    "status": "12月10日 ~ 1月14日",
+    "status_raw": "12月10日 ~ 1月14日",
     "reg_state": "closed",
     "is_past": false,
     "is_new": true,
@@ -3943,48 +3734,6 @@
     "status": "已截止",
     "status_raw": "已截止",
     "reg_state": "closed",
-    "is_past": false,
-    "is_new": false,
-    "month_tag": "",
-    "year": 2027
-  },
-  {
-    "name": "2027 柚花追香半程馬拉松-麻豆場",
-    "link": "",
-    "date_raw": "03/21 日 06:00",
-    "month": 3,
-    "day": 21,
-    "weekday": "日",
-    "start_time": "06:00",
-    "location": "臺南市麻豆區安業國小",
-    "region": "臺南市",
-    "distances": [
-      {
-        "label": "21K",
-        "fee": null,
-        "limit": null
-      },
-      {
-        "label": "12K",
-        "fee": null,
-        "limit": null
-      },
-      {
-        "label": "6K",
-        "fee": null,
-        "limit": null
-      }
-    ],
-    "categories": [
-      "10K+",
-      "休閒",
-      "半馬"
-    ],
-    "max_km": 21.0,
-    "organizer": "麻豆區農會",
-    "status": "",
-    "status_raw": "",
-    "reg_state": "upcoming",
     "is_past": false,
     "is_new": false,
     "month_tag": "",
@@ -4044,15 +3793,15 @@
     "year": 2027
   },
   {
-    "name": "2027 ZEPRO RUN 全國半程馬拉松 - 桃園場",
-    "link": "https://ctrun.tw/ZP270321",
+    "name": "2027 柚花追香半程馬拉松-麻豆場",
+    "link": "",
     "date_raw": "03/21 日 06:00",
     "month": 3,
     "day": 21,
     "weekday": "日",
     "start_time": "06:00",
-    "location": "桃園市大溪區石門水庫南苑停車場",
-    "region": "桃園市",
+    "location": "臺南市麻豆區安業國小",
+    "region": "臺南市",
     "distances": [
       {
         "label": "21K",
@@ -4060,12 +3809,12 @@
         "limit": null
       },
       {
-        "label": "10K",
+        "label": "12K",
         "fee": null,
         "limit": null
       },
       {
-        "label": "3.5K",
+        "label": "6K",
         "fee": null,
         "limit": null
       }
@@ -4076,12 +3825,12 @@
       "半馬"
     ],
     "max_km": 21.0,
-    "organizer": "全統運動用品股份有限公司",
-    "status": "12月10日 ~ 1月14日",
-    "status_raw": "12月10日 ~ 1月14日",
-    "reg_state": "closed",
+    "organizer": "麻豆區農會",
+    "status": "",
+    "status_raw": "",
+    "reg_state": "upcoming",
     "is_past": false,
-    "is_new": true,
+    "is_new": false,
     "month_tag": "",
     "year": 2027
   },
@@ -4430,6 +4179,53 @@
     "year": 2027
   },
   {
+    "name": "2027 第三屆花旗木半程馬拉松",
+    "link": "https://lohasnet.tw/JhuciRun2027/",
+    "date_raw": "03/28 日 06:00",
+    "month": 3,
+    "day": 28,
+    "weekday": "日",
+    "start_time": "06:00",
+    "location": "嘉義縣竹崎鄉竹崎公園風雨球場停車場",
+    "region": "嘉義縣",
+    "distances": [
+      {
+        "label": "21K",
+        "fee": 1200,
+        "limit": null
+      },
+      {
+        "label": "11K",
+        "fee": 1000,
+        "limit": null
+      },
+      {
+        "label": "6K",
+        "fee": 900,
+        "limit": null
+      },
+      {
+        "label": "3K",
+        "fee": 800,
+        "limit": null
+      }
+    ],
+    "categories": [
+      "10K+",
+      "休閒",
+      "半馬"
+    ],
+    "max_km": 21.0,
+    "organizer": "臺灣路跑賽會服務協會",
+    "status": "10月30日 ~ 1月24日",
+    "status_raw": "10月30日 ~ 1月24日",
+    "reg_state": "closed",
+    "is_past": false,
+    "is_new": false,
+    "month_tag": "",
+    "year": 2027
+  },
+  {
     "name": "2027 海風馬拉松",
     "link": "https://bao-ming.com/eb/content/7214#34086",
     "date_raw": "03/28 日 06:00",
@@ -4471,53 +4267,6 @@
     "organizer": "桃園市馬拉松路跑協會",
     "status": "~ 1月29日",
     "status_raw": "~ 1月29日",
-    "reg_state": "closed",
-    "is_past": false,
-    "is_new": false,
-    "month_tag": "",
-    "year": 2027
-  },
-  {
-    "name": "2027 第三屆花旗木半程馬拉松",
-    "link": "https://lohasnet.tw/JhuciRun2027/",
-    "date_raw": "03/28 日 06:00",
-    "month": 3,
-    "day": 28,
-    "weekday": "日",
-    "start_time": "06:00",
-    "location": "嘉義縣竹崎鄉竹崎公園風雨球場停車場",
-    "region": "嘉義縣",
-    "distances": [
-      {
-        "label": "21K",
-        "fee": 1200,
-        "limit": null
-      },
-      {
-        "label": "11K",
-        "fee": 1000,
-        "limit": null
-      },
-      {
-        "label": "6K",
-        "fee": 900,
-        "limit": null
-      },
-      {
-        "label": "3K",
-        "fee": 800,
-        "limit": null
-      }
-    ],
-    "categories": [
-      "10K+",
-      "休閒",
-      "半馬"
-    ],
-    "max_km": 21.0,
-    "organizer": "臺灣路跑賽會服務協會",
-    "status": "10月30日 ~ 1月24日",
-    "status_raw": "10月30日 ~ 1月24日",
     "reg_state": "closed",
     "is_past": false,
     "is_new": false,
@@ -5116,7 +4865,7 @@
     "status_raw": "~ 3月02日",
     "reg_state": "closed",
     "is_past": false,
-    "is_new": true,
+    "is_new": false,
     "month_tag": "",
     "year": 2027
   },
@@ -5751,53 +5500,6 @@
     "year": 2027
   },
   {
-    "name": "2027 中興新村半程馬拉松",
-    "link": "https://lohasnet.tw/ChungHsingVillage2027/",
-    "date_raw": "05/23 日 06:00",
-    "month": 5,
-    "day": 23,
-    "weekday": "日",
-    "start_time": "06:00",
-    "location": "南投縣南投市中興會堂",
-    "region": "南投縣",
-    "distances": [
-      {
-        "label": "21K",
-        "fee": 1200,
-        "limit": null
-      },
-      {
-        "label": "10K",
-        "fee": 1050,
-        "limit": null
-      },
-      {
-        "label": "5K",
-        "fee": 900,
-        "limit": null
-      },
-      {
-        "label": "3K",
-        "fee": 850,
-        "limit": null
-      }
-    ],
-    "categories": [
-      "10K+",
-      "休閒",
-      "半馬"
-    ],
-    "max_km": 21.0,
-    "organizer": "雲林縣三鐵運動協會",
-    "status": "12月15日 ~ 3月31日",
-    "status_raw": "12月15日 ~ 3月31日",
-    "reg_state": "closed",
-    "is_past": false,
-    "is_new": false,
-    "month_tag": "",
-    "year": 2027
-  },
-  {
     "name": "2027 將軍漁港馬拉松",
     "link": "https://bao-ming.com/eb/content/7280#34630",
     "date_raw": "05/23 日 06:00",
@@ -5839,6 +5541,53 @@
     "organizer": "府城國際超級馬拉松協會",
     "status": "11月27日 ~ 4月23日",
     "status_raw": "11月27日 ~ 4月23日",
+    "reg_state": "closed",
+    "is_past": false,
+    "is_new": false,
+    "month_tag": "",
+    "year": 2027
+  },
+  {
+    "name": "2027 中興新村半程馬拉松",
+    "link": "https://lohasnet.tw/ChungHsingVillage2027/",
+    "date_raw": "05/23 日 06:00",
+    "month": 5,
+    "day": 23,
+    "weekday": "日",
+    "start_time": "06:00",
+    "location": "南投縣南投市中興會堂",
+    "region": "南投縣",
+    "distances": [
+      {
+        "label": "21K",
+        "fee": 1200,
+        "limit": null
+      },
+      {
+        "label": "10K",
+        "fee": 1050,
+        "limit": null
+      },
+      {
+        "label": "5K",
+        "fee": 900,
+        "limit": null
+      },
+      {
+        "label": "3K",
+        "fee": 850,
+        "limit": null
+      }
+    ],
+    "categories": [
+      "10K+",
+      "休閒",
+      "半馬"
+    ],
+    "max_km": 21.0,
+    "organizer": "雲林縣三鐵運動協會",
+    "status": "12月15日 ~ 3月31日",
+    "status_raw": "12月15日 ~ 3月31日",
     "reg_state": "closed",
     "is_past": false,
     "is_new": false,
