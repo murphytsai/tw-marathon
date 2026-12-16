@@ -1,365 +1,5 @@
 [
   {
-    "name": "2026 濁水溪紫金馬拉松-花城竹山站",
-    "link": "https://fsurl.cc/261213HW/taipeimarathon",
-    "date_raw": "12/13 日 05:30",
-    "month": 12,
-    "day": 13,
-    "weekday": "日",
-    "start_time": "05:30",
-    "location": "南投縣竹山鎮公所 (557南投縣竹山鎮雲林里公所路100號)",
-    "region": "南投縣",
-    "distances": [
-      {
-        "label": "21K",
-        "fee": null,
-        "limit": null
-      },
-      {
-        "label": "10K",
-        "fee": null,
-        "limit": null
-      },
-      {
-        "label": "5K",
-        "fee": null,
-        "limit": null
-      }
-    ],
-    "categories": [
-      "10K+",
-      "休閒",
-      "半馬"
-    ],
-    "max_km": 21.0,
-    "organizer": "竹山鎮公所",
-    "status": "",
-    "status_raw": "",
-    "reg_state": "upcoming",
-    "is_past": true,
-    "is_new": false,
-    "month_tag": "12月",
-    "year": 2026
-  },
-  {
-    "name": "2026 母子鱷魚40週年-突破前行馬拉松",
-    "link": "https://lohasnet.tw/BNM40thMarathon2026/",
-    "date_raw": "12/13 日 06:00",
-    "month": 12,
-    "day": 13,
-    "weekday": "日",
-    "start_time": "06:00",
-    "location": "臺中市后里區花博花舞館對面廣場",
-    "region": "臺中市",
-    "distances": [
-      {
-        "label": "42.195K",
-        "fee": 1500,
-        "limit": 1500
-      },
-      {
-        "label": "21K",
-        "fee": 1400,
-        "limit": 1500
-      },
-      {
-        "label": "13K",
-        "fee": 1100,
-        "limit": 1000
-      },
-      {
-        "label": "5K",
-        "fee": 900,
-        "limit": 1000
-      }
-    ],
-    "categories": [
-      "10K+",
-      "休閒",
-      "全馬",
-      "半馬"
-    ],
-    "max_km": 42.195,
-    "organizer": "德成鞋業集團",
-    "status": "已截止",
-    "status_raw": "已截止",
-    "reg_state": "closed",
-    "is_past": true,
-    "is_new": false,
-    "month_tag": "",
-    "year": 2026
-  },
-  {
-    "name": "2026 高雄港都國際半程馬拉松",
-    "link": "https://ctrun.tw/MZ261213",
-    "date_raw": "12/13 日 06:00",
-    "month": 12,
-    "day": 13,
-    "weekday": "日",
-    "start_time": "06:00",
-    "location": "高雄市橋頭區橋頭公七公園",
-    "region": "高雄市",
-    "distances": [
-      {
-        "label": "21K",
-        "fee": 1280,
-        "limit": null
-      },
-      {
-        "label": "10K",
-        "fee": 1180,
-        "limit": null
-      },
-      {
-        "label": "3K",
-        "fee": 1080,
-        "limit": null
-      }
-    ],
-    "categories": [
-      "10K+",
-      "休閒",
-      "半馬"
-    ],
-    "max_km": 21.0,
-    "organizer": "全統運動用品股份有限公司",
-    "status": "已截止",
-    "status_raw": "已截止",
-    "reg_state": "closed",
-    "is_past": true,
-    "is_new": false,
-    "month_tag": "",
-    "year": 2026
-  },
-  {
-    "name": "2026 第一屆淡水河正念悠遊跑路跑賽",
-    "link": "https://bao-ming.com/eb/content/7207#33858",
-    "date_raw": "12/13 日 06:20",
-    "month": 12,
-    "day": 13,
-    "weekday": "日",
-    "start_time": "06:20",
-    "location": "新北市蘆洲區成蘆橋下",
-    "region": "新北市",
-    "distances": [
-      {
-        "label": "10K",
-        "fee": 1000,
-        "limit": null
-      },
-      {
-        "label": "5K",
-        "fee": 1000,
-        "limit": null
-      }
-    ],
-    "categories": [
-      "10K+",
-      "休閒"
-    ],
-    "max_km": 10.0,
-    "organizer": "正念悠遊跑推廣團隊",
-    "status": "已截止",
-    "status_raw": "已截止",
-    "reg_state": "closed",
-    "is_past": true,
-    "is_new": false,
-    "month_tag": "",
-    "year": 2026
-  },
-  {
-    "name": "第四屆國姓鹿跑—四鹿尋境・漫跑國姓",
-    "link": "https://irunner.biji.co/2026Guomatathon",
-    "date_raw": "12/13 日 06:30",
-    "month": 12,
-    "day": 13,
-    "weekday": "日",
-    "start_time": "06:30",
-    "location": "南投縣國姓鄉楞嚴宮",
-    "region": "南投縣",
-    "distances": [
-      {
-        "label": "42.195K",
-        "fee": 1400,
-        "limit": 400
-      },
-      {
-        "label": "23K",
-        "fee": 1200,
-        "limit": 400
-      },
-      {
-        "label": "13K",
-        "fee": 1000,
-        "limit": 400
-      },
-      {
-        "label": "4.5K",
-        "fee": 700,
-        "limit": 400
-      }
-    ],
-    "categories": [
-      "10K+",
-      "休閒",
-      "全馬",
-      "半馬"
-    ],
-    "max_km": 42.195,
-    "organizer": "南投縣觀光產業聯盟協會",
-    "status": "已截止",
-    "status_raw": "已截止",
-    "reg_state": "closed",
-    "is_past": true,
-    "is_new": false,
-    "month_tag": "",
-    "year": 2026
-  },
-  {
-    "name": "2026 通霄粉紅超跑馬拉松",
-    "link": "https://lohasnet.tw/Tongxiao2026/",
-    "date_raw": "12/13 日 06:30",
-    "month": 12,
-    "day": 13,
-    "weekday": "日",
-    "start_time": "06:30",
-    "location": "苗栗縣通霄鎮海水浴場",
-    "region": "苗栗縣",
-    "distances": [
-      {
-        "label": "42.195K",
-        "fee": 1400,
-        "limit": 1200
-      },
-      {
-        "label": "23K",
-        "fee": 1200,
-        "limit": 1900
-      },
-      {
-        "label": "12K",
-        "fee": 1000,
-        "limit": 1900
-      },
-      {
-        "label": "4.5K",
-        "fee": 800,
-        "limit": 1000
-      }
-    ],
-    "categories": [
-      "10K+",
-      "休閒",
-      "全馬",
-      "半馬"
-    ],
-    "max_km": 42.195,
-    "organizer": "苗栗縣通霄慢跑協會",
-    "status": "已截止",
-    "status_raw": "已截止",
-    "reg_state": "closed",
-    "is_past": true,
-    "is_new": false,
-    "month_tag": "",
-    "year": 2026
-  },
-  {
-    "name": "2026 第43屆曾文水庫馬拉松",
-    "link": "https://bao-ming.com/eb/content/7065#33155",
-    "date_raw": "12/13 日 07:00",
-    "month": 12,
-    "day": 13,
-    "weekday": "日",
-    "start_time": "07:00",
-    "location": "臺南市楠西區經濟部水利署南區水資源分署曾文水庫",
-    "region": "臺南市",
-    "distances": [
-      {
-        "label": "42.195K",
-        "fee": 1000,
-        "limit": 500
-      },
-      {
-        "label": "21.3K",
-        "fee": 800,
-        "limit": 1000
-      },
-      {
-        "label": "12K",
-        "fee": 700,
-        "limit": 1500
-      },
-      {
-        "label": "3K",
-        "fee": 500,
-        "limit": 800
-      }
-    ],
-    "categories": [
-      "10K+",
-      "休閒",
-      "全馬",
-      "半馬"
-    ],
-    "max_km": 42.195,
-    "organizer": "臺南市政府/中華民國田徑協會",
-    "status": "已截止",
-    "status_raw": "已截止",
-    "reg_state": "closed",
-    "is_past": true,
-    "is_new": false,
-    "month_tag": "",
-    "year": 2026
-  },
-  {
-    "name": "2026 感恩公益馬拉",
-    "link": "https://sportaiwan.com/activity/activity_desc.php?activity=185",
-    "date_raw": "12/13 日 07:20",
-    "month": 12,
-    "day": 13,
-    "weekday": "日",
-    "start_time": "07:20",
-    "location": "新北市鶯歌區三鶯河濱公園",
-    "region": "新北市",
-    "distances": [
-      {
-        "label": "42.195K",
-        "fee": null,
-        "limit": 250
-      },
-      {
-        "label": "21K",
-        "fee": null,
-        "limit": 250
-      },
-      {
-        "label": "10K",
-        "fee": null,
-        "limit": 200
-      },
-      {
-        "label": "5K",
-        "fee": null,
-        "limit": 200
-      }
-    ],
-    "categories": [
-      "10K+",
-      "休閒",
-      "全馬",
-      "半馬"
-    ],
-    "max_km": 42.195,
-    "organizer": "影流文創/SPORTAIWAN",
-    "status": "已截止",
-    "status_raw": "已截止",
-    "reg_state": "closed",
-    "is_past": true,
-    "is_new": true,
-    "month_tag": "",
-    "year": 2026
-  },
-  {
     "name": "最強市民飆5K－新北市5000公尺挑戰賽 十二月場",
     "link": "http://esg.soonest.com/Home/Index",
     "date_raw": "12/16 三 18:30",
@@ -384,9 +24,9 @@
     "status": "已截止",
     "status_raw": "已截止",
     "reg_state": "closed",
-    "is_past": false,
+    "is_past": true,
     "is_new": false,
-    "month_tag": "",
+    "month_tag": "12月",
     "year": 2026
   },
   {
@@ -642,7 +282,7 @@
     "status_raw": "已截止",
     "reg_state": "closed",
     "is_past": false,
-    "is_new": true,
+    "is_new": false,
     "month_tag": "",
     "year": 2026
   },
@@ -683,42 +323,6 @@
     "status": "已截止",
     "status_raw": "已截止",
     "reg_state": "closed",
-    "is_past": false,
-    "is_new": false,
-    "month_tag": "",
-    "year": 2026
-  },
-  {
-    "name": "2026 臺北馬拉松",
-    "link": "https://www.taipeicitymarathon.com/",
-    "date_raw": "12/20 日 06:30",
-    "month": 12,
-    "day": 20,
-    "weekday": "日",
-    "start_time": "06:30",
-    "location": "臺北市信義區臺北市政府",
-    "region": "臺北市",
-    "distances": [
-      {
-        "label": "42.195K",
-        "fee": 2200,
-        "limit": 9000
-      },
-      {
-        "label": "21.0975K",
-        "fee": 1600,
-        "limit": 19000
-      }
-    ],
-    "categories": [
-      "全馬",
-      "半馬"
-    ],
-    "max_km": 42.195,
-    "organizer": "臺北市政府",
-    "status": "6月22日 ~",
-    "status_raw": "6月22日 ~",
-    "reg_state": "open",
     "is_past": false,
     "is_new": false,
     "month_tag": "",
@@ -772,6 +376,42 @@
     "status": "已截止",
     "status_raw": "已截止",
     "reg_state": "closed",
+    "is_past": false,
+    "is_new": false,
+    "month_tag": "",
+    "year": 2026
+  },
+  {
+    "name": "2026 臺北馬拉松",
+    "link": "https://www.taipeicitymarathon.com/",
+    "date_raw": "12/20 日 06:30",
+    "month": 12,
+    "day": 20,
+    "weekday": "日",
+    "start_time": "06:30",
+    "location": "臺北市信義區臺北市政府",
+    "region": "臺北市",
+    "distances": [
+      {
+        "label": "42.195K",
+        "fee": 2200,
+        "limit": 9000
+      },
+      {
+        "label": "21.0975K",
+        "fee": 1600,
+        "limit": 19000
+      }
+    ],
+    "categories": [
+      "全馬",
+      "半馬"
+    ],
+    "max_km": 42.195,
+    "organizer": "臺北市政府",
+    "status": "6月22日 ~",
+    "status_raw": "6月22日 ~",
+    "reg_state": "open",
     "is_past": false,
     "is_new": false,
     "month_tag": "",
@@ -2400,54 +2040,6 @@
     "year": 2027
   },
   {
-    "name": "2027 年嘉義半程馬拉松",
-    "link": "https://fsurl.cc/270221JE/taipeimarathon",
-    "date_raw": "02/21 日 06:00",
-    "month": 2,
-    "day": 21,
-    "weekday": "日",
-    "start_time": "06:00",
-    "location": "嘉義縣中埔鄉多功能運動公園",
-    "region": "嘉義縣",
-    "distances": [
-      {
-        "label": "21K",
-        "fee": null,
-        "limit": null
-      },
-      {
-        "label": "10K",
-        "fee": null,
-        "limit": null
-      },
-      {
-        "label": "5K",
-        "fee": null,
-        "limit": null
-      },
-      {
-        "label": "",
-        "fee": null,
-        "limit": null
-      }
-    ],
-    "categories": [
-      "10K+",
-      "休閒",
-      "半馬",
-      "特殊"
-    ],
-    "max_km": 21.0,
-    "organizer": "Rise創意活動企劃",
-    "status": "",
-    "status_raw": "",
-    "reg_state": "upcoming",
-    "is_past": false,
-    "is_new": false,
-    "month_tag": "",
-    "year": 2027
-  },
-  {
     "name": "2027 晨曦麥香-馳舞向前馬拉松",
     "link": "https://lohasnet.tw/MaiXiang2027/",
     "date_raw": "02/21 日 06:00",
@@ -2490,6 +2082,54 @@
     "status": "已截止",
     "status_raw": "已截止",
     "reg_state": "closed",
+    "is_past": false,
+    "is_new": false,
+    "month_tag": "",
+    "year": 2027
+  },
+  {
+    "name": "2027 年嘉義半程馬拉松",
+    "link": "https://fsurl.cc/270221JE/taipeimarathon",
+    "date_raw": "02/21 日 06:00",
+    "month": 2,
+    "day": 21,
+    "weekday": "日",
+    "start_time": "06:00",
+    "location": "嘉義縣中埔鄉多功能運動公園",
+    "region": "嘉義縣",
+    "distances": [
+      {
+        "label": "21K",
+        "fee": null,
+        "limit": null
+      },
+      {
+        "label": "10K",
+        "fee": null,
+        "limit": null
+      },
+      {
+        "label": "5K",
+        "fee": null,
+        "limit": null
+      },
+      {
+        "label": "",
+        "fee": null,
+        "limit": null
+      }
+    ],
+    "categories": [
+      "10K+",
+      "休閒",
+      "半馬",
+      "特殊"
+    ],
+    "max_km": 21.0,
+    "organizer": "Rise創意活動企劃",
+    "status": "",
+    "status_raw": "",
+    "reg_state": "upcoming",
     "is_past": false,
     "is_new": false,
     "month_tag": "",
@@ -2913,42 +2553,6 @@
     "year": 2027
   },
   {
-    "name": "2027 南山人壽臺北國道馬拉松",
-    "link": "https://www.taipeifreewaymarathon.com/",
-    "date_raw": "03/07 日 05:30",
-    "month": 3,
-    "day": 7,
-    "weekday": "日",
-    "start_time": "05:30",
-    "location": "臺北市大同區淡水河六號敦煌水門",
-    "region": "臺北市",
-    "distances": [
-      {
-        "label": "42.195K",
-        "fee": 1300,
-        "limit": 500
-      },
-      {
-        "label": "21.0975K",
-        "fee": 1100,
-        "limit": 5500
-      }
-    ],
-    "categories": [
-      "全馬",
-      "半馬"
-    ],
-    "max_km": 42.195,
-    "organizer": "中華民國路跑協會",
-    "status": "~ 1月07日",
-    "status_raw": "~ 1月07日",
-    "reg_state": "closed",
-    "is_past": false,
-    "is_new": false,
-    "month_tag": "",
-    "year": 2027
-  },
-  {
     "name": "2027 臺南古都國際半程馬拉松",
     "link": "https://bao-ming.com/eb/content/7181#33748",
     "date_raw": "03/07 日 05:30",
@@ -2984,6 +2588,42 @@
     "organizer": "臺南市政府",
     "status": "已截止",
     "status_raw": "已截止",
+    "reg_state": "closed",
+    "is_past": false,
+    "is_new": false,
+    "month_tag": "",
+    "year": 2027
+  },
+  {
+    "name": "2027 南山人壽臺北國道馬拉松",
+    "link": "https://www.taipeifreewaymarathon.com/",
+    "date_raw": "03/07 日 05:30",
+    "month": 3,
+    "day": 7,
+    "weekday": "日",
+    "start_time": "05:30",
+    "location": "臺北市大同區淡水河六號敦煌水門",
+    "region": "臺北市",
+    "distances": [
+      {
+        "label": "42.195K",
+        "fee": 1300,
+        "limit": 500
+      },
+      {
+        "label": "21.0975K",
+        "fee": 1100,
+        "limit": 5500
+      }
+    ],
+    "categories": [
+      "全馬",
+      "半馬"
+    ],
+    "max_km": 42.195,
+    "organizer": "中華民國路跑協會",
+    "status": "~ 1月07日",
+    "status_raw": "~ 1月07日",
     "reg_state": "closed",
     "is_past": false,
     "is_new": false,
@@ -4691,6 +4331,48 @@
     "year": 2027
   },
   {
+    "name": "2027 ZEPRO RUN 全國半程馬拉松 - 高雄場",
+    "link": "https://ctrun.tw/ZP0411",
+    "date_raw": "04/11 日 06:00",
+    "month": 4,
+    "day": 11,
+    "weekday": "日",
+    "start_time": "06:00",
+    "location": "高雄市前鎮區時代大道",
+    "region": "高雄市",
+    "distances": [
+      {
+        "label": "21K",
+        "fee": null,
+        "limit": null
+      },
+      {
+        "label": "10K",
+        "fee": null,
+        "limit": null
+      },
+      {
+        "label": "4K",
+        "fee": null,
+        "limit": null
+      }
+    ],
+    "categories": [
+      "10K+",
+      "休閒",
+      "半馬"
+    ],
+    "max_km": 21.0,
+    "organizer": "全統運動用品股份有限公司",
+    "status": "12月11日 ~ 1月14日",
+    "status_raw": "12月11日 ~ 1月14日",
+    "reg_state": "closed",
+    "is_past": false,
+    "is_new": true,
+    "month_tag": "",
+    "year": 2027
+  },
+  {
     "name": "2027 七股生態馬拉松",
     "link": "https://bao-ming.com/eb/content/7253#34346",
     "date_raw": "04/11 日 06:00",
@@ -4735,48 +4417,6 @@
     "reg_state": "closed",
     "is_past": false,
     "is_new": false,
-    "month_tag": "",
-    "year": 2027
-  },
-  {
-    "name": "2027 ZEPRO RUN 全國半程馬拉松 - 高雄場",
-    "link": "https://ctrun.tw/ZP0411",
-    "date_raw": "04/11 日 06:00",
-    "month": 4,
-    "day": 11,
-    "weekday": "日",
-    "start_time": "06:00",
-    "location": "高雄市前鎮區時代大道",
-    "region": "高雄市",
-    "distances": [
-      {
-        "label": "21K",
-        "fee": null,
-        "limit": null
-      },
-      {
-        "label": "10K",
-        "fee": null,
-        "limit": null
-      },
-      {
-        "label": "4K",
-        "fee": null,
-        "limit": null
-      }
-    ],
-    "categories": [
-      "10K+",
-      "休閒",
-      "半馬"
-    ],
-    "max_km": 21.0,
-    "organizer": "全統運動用品股份有限公司",
-    "status": "12月11日 ~ 1月14日",
-    "status_raw": "12月11日 ~ 1月14日",
-    "reg_state": "closed",
-    "is_past": false,
-    "is_new": true,
     "month_tag": "",
     "year": 2027
   },
