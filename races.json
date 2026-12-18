@@ -728,9 +728,9 @@
     ],
     "max_km": 42.195,
     "organizer": "國立虎尾科技大學體育室",
-    "status": "~ 12月17日 (最後一天)",
-    "status_raw": "~ 12月17日 (最後一天)",
-    "reg_state": "open",
+    "status": "已截止",
+    "status_raw": "已截止",
+    "reg_state": "closed",
     "is_past": false,
     "is_new": false,
     "month_tag": "",
@@ -1209,7 +1209,7 @@
     "status_raw": "1月04日 ~ 1月10日",
     "reg_state": "closed",
     "is_past": false,
-    "is_new": true,
+    "is_new": false,
     "month_tag": "",
     "year": 2027
   },
@@ -2203,7 +2203,7 @@
     "status_raw": "2月15日 ~ 2月21日",
     "reg_state": "closed",
     "is_past": false,
-    "is_new": true,
+    "is_new": false,
     "month_tag": "",
     "year": 2027
   },
@@ -3174,8 +3174,8 @@
     ],
     "max_km": 42.195,
     "organizer": "高雄市鳳山慢跑協會",
-    "status": "10月18日 ~ 12月20日 (最後四天)",
-    "status_raw": "10月18日 ~ 12月20日 (最後四天)",
+    "status": "10月18日 ~ 12月20日 (最後三天)",
+    "status_raw": "10月18日 ~ 12月20日 (最後三天)",
     "reg_state": "open",
     "is_past": false,
     "is_new": false,
@@ -3208,7 +3208,7 @@
     "status_raw": "3月08日 ~ 3月14日",
     "reg_state": "closed",
     "is_past": false,
-    "is_new": true,
+    "is_new": false,
     "month_tag": "",
     "year": 2027
   },
@@ -3293,8 +3293,8 @@
     ],
     "max_km": 50.0,
     "organizer": "連江縣交通旅遊局",
-    "status": "11月24日 ~ 12月24日",
-    "status_raw": "11月24日 ~ 12月24日",
+    "status": "11月24日 ~ 12月24日 (最後一週)",
+    "status_raw": "11月24日 ~ 12月24日 (最後一週)",
     "reg_state": "open",
     "is_past": false,
     "is_new": false,
@@ -3339,7 +3339,7 @@
     "status_raw": "12月10日 ~ 1月14日",
     "reg_state": "closed",
     "is_past": false,
-    "is_new": true,
+    "is_new": false,
     "month_tag": "",
     "year": 2027
   },
@@ -4213,7 +4213,7 @@
     "status_raw": "11月02日 ~ 12月23日 (最後一週)",
     "reg_state": "open",
     "is_past": false,
-    "is_new": true,
+    "is_new": false,
     "month_tag": "",
     "year": 2027
   },
@@ -4410,7 +4410,7 @@
     "status_raw": "12月11日 ~ 1月14日",
     "reg_state": "closed",
     "is_past": false,
-    "is_new": true,
+    "is_new": false,
     "month_tag": "",
     "year": 2027
   },
@@ -4501,6 +4501,42 @@
     "reg_state": "closed",
     "is_past": false,
     "is_new": false,
+    "month_tag": "",
+    "year": 2027
+  },
+  {
+    "name": "2027 理想生活：跑癮症候群 路跑活動",
+    "link": "https://ctrun.tw/9X1Cs",
+    "date_raw": "04/11 日 07:00",
+    "month": 4,
+    "day": 11,
+    "weekday": "日",
+    "start_time": "07:00",
+    "location": "新北市三重區新北大都會公園水漾啵啵廣場",
+    "region": "新北市",
+    "distances": [
+      {
+        "label": "10K",
+        "fee": 1290,
+        "limit": null
+      },
+      {
+        "label": "3.5K",
+        "fee": 990,
+        "limit": null
+      }
+    ],
+    "categories": [
+      "10K+",
+      "休閒"
+    ],
+    "max_km": 10.0,
+    "organizer": "全統運動用品股份有限公司",
+    "status": "~ 1月29日",
+    "status_raw": "~ 1月29日",
+    "reg_state": "closed",
+    "is_past": false,
+    "is_new": true,
     "month_tag": "",
     "year": 2027
   },
@@ -4694,7 +4730,7 @@
     "status_raw": "12月08日 ~ 3月27日",
     "reg_state": "closed",
     "is_past": false,
-    "is_new": true,
+    "is_new": false,
     "month_tag": "",
     "year": 2027
   },
@@ -5745,7 +5781,7 @@
     "status_raw": "",
     "reg_state": "upcoming",
     "is_past": false,
-    "is_new": true,
+    "is_new": false,
     "month_tag": "",
     "year": 2027
   },
