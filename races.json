@@ -1,35 +1,5 @@
 [
   {
-    "name": "最強市民飆5K－新北市5000公尺挑戰賽 十二月場",
-    "link": "http://esg.soonest.com/Home/Index",
-    "date_raw": "12/16 三 18:30",
-    "month": 12,
-    "day": 16,
-    "weekday": "三",
-    "start_time": "18:30",
-    "location": "新北市板橋區第一運動場",
-    "region": "新北市",
-    "distances": [
-      {
-        "label": "5K",
-        "fee": 0,
-        "limit": null
-      }
-    ],
-    "categories": [
-      "休閒"
-    ],
-    "max_km": 5.0,
-    "organizer": "捷迅股份有限公司",
-    "status": "已截止",
-    "status_raw": "已截止",
-    "reg_state": "closed",
-    "is_past": true,
-    "is_new": false,
-    "month_tag": "12月",
-    "year": 2026
-  },
-  {
     "name": "2026 臺北馬拉松-耶誕歡樂早餐跑",
     "link": "https://www.taipeicitymarathon.com/breakfastrun.php",
     "date_raw": "12/19 六 06:00",
@@ -61,7 +31,7 @@
     "reg_state": "closed",
     "is_past": true,
     "is_new": false,
-    "month_tag": "",
+    "month_tag": "12月",
     "year": 2026
   },
   {
@@ -281,7 +251,7 @@
     "status": "已截止",
     "status_raw": "已截止",
     "reg_state": "closed",
-    "is_past": false,
+    "is_past": true,
     "is_new": false,
     "month_tag": "",
     "year": 2026
@@ -323,7 +293,7 @@
     "status": "已截止",
     "status_raw": "已截止",
     "reg_state": "closed",
-    "is_past": false,
+    "is_past": true,
     "is_new": false,
     "month_tag": "",
     "year": 2026
@@ -376,7 +346,7 @@
     "status": "已截止",
     "status_raw": "已截止",
     "reg_state": "closed",
-    "is_past": false,
+    "is_past": true,
     "is_new": false,
     "month_tag": "",
     "year": 2026
@@ -412,7 +382,7 @@
     "status": "6月22日 ~",
     "status_raw": "6月22日 ~",
     "reg_state": "open",
-    "is_past": false,
+    "is_past": true,
     "is_new": false,
     "month_tag": "",
     "year": 2026
@@ -1448,8 +1418,8 @@
     ],
     "max_km": 63.0,
     "organizer": "社團法人中華民國超級馬拉松運動協會",
-    "status": "~ 12月22日 (最後四天)",
-    "status_raw": "~ 12月22日 (最後四天)",
+    "status": "~ 12月22日 (最後三天)",
+    "status_raw": "~ 12月22日 (最後三天)",
     "reg_state": "open",
     "is_past": false,
     "is_new": false,
@@ -2631,48 +2601,6 @@
     "year": 2027
   },
   {
-    "name": "2027 ZEPRO RUN 全國半程馬拉松 - 新北場",
-    "link": "https://ctrun.tw/ZP2737",
-    "date_raw": "03/07 日 06:00",
-    "month": 3,
-    "day": 7,
-    "weekday": "日",
-    "start_time": "06:00",
-    "location": "新北市板橋區浮洲橋下廣場",
-    "region": "新北市",
-    "distances": [
-      {
-        "label": "21K",
-        "fee": null,
-        "limit": null
-      },
-      {
-        "label": "10K",
-        "fee": null,
-        "limit": null
-      },
-      {
-        "label": "4.5K",
-        "fee": null,
-        "limit": null
-      }
-    ],
-    "categories": [
-      "10K+",
-      "休閒",
-      "半馬"
-    ],
-    "max_km": 21.0,
-    "organizer": "全統運動用品股份有限公司",
-    "status": "11月17日 ~ 12月23日 (最後一週)",
-    "status_raw": "11月17日 ~ 12月23日 (最後一週)",
-    "reg_state": "open",
-    "is_past": false,
-    "is_new": false,
-    "month_tag": "",
-    "year": 2027
-  },
-  {
     "name": "2027 晚崙西亞東河馬拉松",
     "link": "https://bao-ming.com/eb/content/7260#34518",
     "date_raw": "03/07 日 06:00",
@@ -2709,6 +2637,48 @@
     "status": "11月18日 ~ 2月10日",
     "status_raw": "11月18日 ~ 2月10日",
     "reg_state": "closed",
+    "is_past": false,
+    "is_new": false,
+    "month_tag": "",
+    "year": 2027
+  },
+  {
+    "name": "2027 ZEPRO RUN 全國半程馬拉松 - 新北場",
+    "link": "https://ctrun.tw/ZP2737",
+    "date_raw": "03/07 日 06:00",
+    "month": 3,
+    "day": 7,
+    "weekday": "日",
+    "start_time": "06:00",
+    "location": "新北市板橋區浮洲橋下廣場",
+    "region": "新北市",
+    "distances": [
+      {
+        "label": "21K",
+        "fee": null,
+        "limit": null
+      },
+      {
+        "label": "10K",
+        "fee": null,
+        "limit": null
+      },
+      {
+        "label": "4.5K",
+        "fee": null,
+        "limit": null
+      }
+    ],
+    "categories": [
+      "10K+",
+      "休閒",
+      "半馬"
+    ],
+    "max_km": 21.0,
+    "organizer": "全統運動用品股份有限公司",
+    "status": "11月17日 ~ 12月23日 (最後四天)",
+    "status_raw": "11月17日 ~ 12月23日 (最後四天)",
+    "reg_state": "open",
     "is_past": false,
     "is_new": false,
     "month_tag": "",
@@ -3174,8 +3144,8 @@
     ],
     "max_km": 42.195,
     "organizer": "高雄市鳳山慢跑協會",
-    "status": "10月18日 ~ 12月20日 (最後二天)",
-    "status_raw": "10月18日 ~ 12月20日 (最後二天)",
+    "status": "10月18日 ~ 12月20日 (最後一天)",
+    "status_raw": "10月18日 ~ 12月20日 (最後一天)",
     "reg_state": "open",
     "is_past": false,
     "is_new": false,
@@ -4209,8 +4179,8 @@
     ],
     "max_km": 42.195,
     "organizer": "宜蘭縣政府/杏輝醫藥集團",
-    "status": "11月02日 ~ 12月23日 (最後一週)",
-    "status_raw": "11月02日 ~ 12月23日 (最後一週)",
+    "status": "11月02日 ~ 12月23日 (最後四天)",
+    "status_raw": "11月02日 ~ 12月23日 (最後四天)",
     "reg_state": "open",
     "is_past": false,
     "is_new": false,
