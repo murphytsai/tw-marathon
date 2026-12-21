@@ -1418,8 +1418,8 @@
     ],
     "max_km": 63.0,
     "organizer": "社團法人中華民國超級馬拉松運動協會",
-    "status": "~ 12月22日 (最後三天)",
-    "status_raw": "~ 12月22日 (最後三天)",
+    "status": "~ 12月22日 (最後二天)",
+    "status_raw": "~ 12月22日 (最後二天)",
     "reg_state": "open",
     "is_past": false,
     "is_new": false,
@@ -2676,8 +2676,8 @@
     ],
     "max_km": 21.0,
     "organizer": "全統運動用品股份有限公司",
-    "status": "11月17日 ~ 12月23日 (最後四天)",
-    "status_raw": "11月17日 ~ 12月23日 (最後四天)",
+    "status": "11月17日 ~ 12月23日 (最後三天)",
+    "status_raw": "11月17日 ~ 12月23日 (最後三天)",
     "reg_state": "open",
     "is_past": false,
     "is_new": false,
@@ -2840,6 +2840,64 @@
     "reg_state": "closed",
     "is_past": false,
     "is_new": false,
+    "month_tag": "",
+    "year": 2027
+  },
+  {
+    "name": "2027鄉鎮之美公益馬拉松—臺中大里場",
+    "link": "https://www.focusline.com.tw/270313KC",
+    "date_raw": "03/13 六 05:00",
+    "month": 3,
+    "day": 13,
+    "weekday": "六",
+    "start_time": "05:00",
+    "location": "臺中市大里區竹仔坑環保生態園區",
+    "region": "臺中市",
+    "distances": [
+      {
+        "label": "53K",
+        "fee": null,
+        "limit": null
+      },
+      {
+        "label": "42.4K",
+        "fee": null,
+        "limit": null
+      },
+      {
+        "label": "31.8K",
+        "fee": null,
+        "limit": null
+      },
+      {
+        "label": "21.2K",
+        "fee": null,
+        "limit": null
+      },
+      {
+        "label": "10.6K",
+        "fee": null,
+        "limit": null
+      },
+      {
+        "label": "5.4K",
+        "fee": null,
+        "limit": null
+      }
+    ],
+    "categories": [
+      "10K+",
+      "休閒",
+      "全馬",
+      "半馬"
+    ],
+    "max_km": 53.0,
+    "organizer": "臺灣鄉鎮之美公益協會",
+    "status": "12月18日 ~ 2月20日",
+    "status_raw": "12月18日 ~ 2月20日",
+    "reg_state": "closed",
+    "is_past": false,
+    "is_new": true,
     "month_tag": "",
     "year": 2027
   },
@@ -3144,9 +3202,9 @@
     ],
     "max_km": 42.195,
     "organizer": "高雄市鳳山慢跑協會",
-    "status": "10月18日 ~ 12月20日 (最後一天)",
-    "status_raw": "10月18日 ~ 12月20日 (最後一天)",
-    "reg_state": "open",
+    "status": "已截止",
+    "status_raw": "已截止",
+    "reg_state": "closed",
     "is_past": false,
     "is_new": false,
     "month_tag": "",
@@ -3263,8 +3321,8 @@
     ],
     "max_km": 50.0,
     "organizer": "連江縣交通旅遊局",
-    "status": "11月24日 ~ 12月24日 (最後一週)",
-    "status_raw": "11月24日 ~ 12月24日 (最後一週)",
+    "status": "11月24日 ~ 12月24日 (最後四天)",
+    "status_raw": "11月24日 ~ 12月24日 (最後四天)",
     "reg_state": "open",
     "is_past": false,
     "is_new": false,
@@ -3590,11 +3648,11 @@
     ],
     "max_km": 109.0,
     "organizer": "SUPERACE/社團法人臺灣體育運動競技協會",
-    "status": "7月09日 ~ 1月21日",
-    "status_raw": "7月09日 ~ 1月21日",
+    "status": "7月09日 ~ 2月18日",
+    "status_raw": "7月09日 ~ 2月18日",
     "reg_state": "closed",
     "is_past": false,
-    "is_new": false,
+    "is_new": true,
     "month_tag": "",
     "year": 2027
   },
@@ -3947,11 +4005,11 @@
     ],
     "max_km": 20.0,
     "organizer": "SUPERACE/社團法人臺灣體育運動競技協會",
-    "status": "7月09日 ~ 1月21日",
-    "status_raw": "7月09日 ~ 1月21日",
+    "status": "7月09日 ~ 2月18日",
+    "status_raw": "7月09日 ~ 2月18日",
     "reg_state": "closed",
     "is_past": false,
-    "is_new": false,
+    "is_new": true,
     "month_tag": "",
     "year": 2027
   },
@@ -4179,8 +4237,8 @@
     ],
     "max_km": 42.195,
     "organizer": "宜蘭縣政府/杏輝醫藥集團",
-    "status": "11月02日 ~ 12月23日 (最後四天)",
-    "status_raw": "11月02日 ~ 12月23日 (最後四天)",
+    "status": "11月02日 ~ 12月23日 (最後三天)",
+    "status_raw": "11月02日 ~ 12月23日 (最後三天)",
     "reg_state": "open",
     "is_past": false,
     "is_new": false,
@@ -4967,29 +5025,29 @@
   },
   {
     "name": "2027 第一屆普法道濟寺半程馬拉松",
-    "link": "",
-    "date_raw": "05/02 日",
+    "link": "https://www.joinnow.com.tw/about.php?cnt_id=157&type=1",
+    "date_raw": "05/02 日 06:00",
     "month": 5,
     "day": 2,
     "weekday": "日",
-    "start_time": "",
+    "start_time": "06:00",
     "location": "臺南市安南區普法道濟寺",
     "region": "臺南市",
     "distances": [
       {
         "label": "21K",
-        "fee": null,
-        "limit": null
+        "fee": 1280,
+        "limit": 1000
       },
       {
         "label": "10K",
-        "fee": null,
-        "limit": null
+        "fee": 1180,
+        "limit": 1000
       },
       {
         "label": "5K",
-        "fee": null,
-        "limit": null
+        "fee": 1080,
+        "limit": 1000
       }
     ],
     "categories": [
@@ -4999,11 +5057,11 @@
     ],
     "max_km": 21.0,
     "organizer": "臺南市早起鳥路跑恊會",
-    "status": "",
-    "status_raw": "",
-    "reg_state": "upcoming",
+    "status": "~ 3月23日",
+    "status_raw": "~ 3月23日",
+    "reg_state": "closed",
     "is_past": false,
-    "is_new": false,
+    "is_new": true,
     "month_tag": "",
     "year": 2027
   },
@@ -5129,7 +5187,7 @@
     "status_raw": "12月11日 ~ 3月31日",
     "reg_state": "closed",
     "is_past": false,
-    "is_new": true,
+    "is_new": false,
     "month_tag": "",
     "year": 2027
   },
@@ -5615,6 +5673,54 @@
     "is_past": false,
     "is_new": true,
     "month_tag": "10月",
+    "year": 2027
+  },
+  {
+    "name": "2027 蘆竹機捷馬拉松(秋季普查)",
+    "link": "",
+    "date_raw": "10/10 日",
+    "month": 10,
+    "day": 10,
+    "weekday": "日",
+    "start_time": "",
+    "location": "桃園市蘆竹區外社橋",
+    "region": "桃園市",
+    "distances": [
+      {
+        "label": "42.195K",
+        "fee": null,
+        "limit": null
+      },
+      {
+        "label": "21K",
+        "fee": null,
+        "limit": null
+      },
+      {
+        "label": "10K",
+        "fee": null,
+        "limit": null
+      },
+      {
+        "label": "4K",
+        "fee": null,
+        "limit": null
+      }
+    ],
+    "categories": [
+      "10K+",
+      "休閒",
+      "全馬",
+      "半馬"
+    ],
+    "max_km": 42.195,
+    "organizer": "桃園市蘆竹區公所/桃園市蘆竹區體育會",
+    "status": "",
+    "status_raw": "",
+    "reg_state": "upcoming",
+    "is_past": false,
+    "is_new": true,
+    "month_tag": "",
     "year": 2027
   },
   {
