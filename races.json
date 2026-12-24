@@ -2246,9 +2246,9 @@
     ],
     "max_km": 21.0,
     "organizer": "全統運動用品股份有限公司",
-    "status": "11月17日 ~ 12月23日 (最後一天)",
-    "status_raw": "11月17日 ~ 12月23日 (最後一天)",
-    "reg_state": "open",
+    "status": "已截止",
+    "status_raw": "已截止",
+    "reg_state": "closed",
     "is_past": false,
     "is_new": false,
     "month_tag": "",
@@ -2324,8 +2324,8 @@
     ],
     "max_km": 12.0,
     "organizer": "桃園市體育總會馬拉松委員會/桃園市政府體育局",
-    "status": "~ 12月30日",
-    "status_raw": "~ 12月30日",
+    "status": "~ 12月30日 (最後一週)",
+    "status_raw": "~ 12月30日 (最後一週)",
     "reg_state": "open",
     "is_past": false,
     "is_new": false,
@@ -2366,11 +2366,11 @@
     ],
     "max_km": 21.0,
     "organizer": "國際扶輪3502地區",
-    "status": "10月01日 ~ 1月15日",
-    "status_raw": "10月01日 ~ 1月15日",
-    "reg_state": "closed",
+    "status": "10月01日 ~ 12月30日 (最後一週)",
+    "status_raw": "10月01日 ~ 12月30日 (最後一週)",
+    "reg_state": "open",
     "is_past": false,
-    "is_new": false,
+    "is_new": true,
     "month_tag": "",
     "year": 2027
   },
@@ -2892,8 +2892,8 @@
     ],
     "max_km": 50.0,
     "organizer": "連江縣交通旅遊局",
-    "status": "11月24日 ~ 12月24日 (最後二天)",
-    "status_raw": "11月24日 ~ 12月24日 (最後二天)",
+    "status": "11月24日 ~ 12月24日 (最後一天)",
+    "status_raw": "11月24日 ~ 12月24日 (最後一天)",
     "reg_state": "open",
     "is_past": false,
     "is_new": false,
@@ -3627,7 +3627,7 @@
   },
   {
     "name": "2027 第一屆新北市雙溪馬拉松",
-    "link": "https://shuangximarathon.com.tw/",
+    "link": "https://irunner.biji.co/2027ShuangxiMarathon",
     "date_raw": "03/28 日 07:30",
     "month": 3,
     "day": 28,
@@ -3849,9 +3849,9 @@
     ],
     "max_km": 42.195,
     "organizer": "宜蘭縣政府/杏輝醫藥集團",
-    "status": "11月02日 ~ 12月23日 (最後一天)",
-    "status_raw": "11月02日 ~ 12月23日 (最後一天)",
-    "reg_state": "open",
+    "status": "已截止",
+    "status_raw": "已截止",
+    "reg_state": "closed",
     "is_past": false,
     "is_new": false,
     "month_tag": "",
@@ -4228,54 +4228,6 @@
     "year": 2027
   },
   {
-    "name": "2027 第二屆員山烤雞馬拉松",
-    "link": "",
-    "date_raw": "04/17 六",
-    "month": 4,
-    "day": 17,
-    "weekday": "六",
-    "start_time": "",
-    "location": "宜蘭縣員山鄉大湖國小",
-    "region": "宜蘭縣",
-    "distances": [
-      {
-        "label": "42.195K",
-        "fee": null,
-        "limit": null
-      },
-      {
-        "label": "21K",
-        "fee": null,
-        "limit": null
-      },
-      {
-        "label": "10K",
-        "fee": null,
-        "limit": null
-      },
-      {
-        "label": "5K",
-        "fee": null,
-        "limit": null
-      }
-    ],
-    "categories": [
-      "10K+",
-      "休閒",
-      "全馬",
-      "半馬"
-    ],
-    "max_km": 42.195,
-    "organizer": "影流文創",
-    "status": "",
-    "status_raw": "",
-    "reg_state": "upcoming",
-    "is_past": false,
-    "is_new": false,
-    "month_tag": "",
-    "year": 2027
-  },
-  {
     "name": "2027 全國視障公益路跑賽",
     "link": "",
     "date_raw": "04/17 六",
@@ -4584,6 +4536,54 @@
     "year": 2027
   },
   {
+    "name": "2027 第二屆員山烤雞馬拉松",
+    "link": "https://sportaiwan.com/activity/activity_desc.php?activity=201",
+    "date_raw": "05/01 六 06:00",
+    "month": 5,
+    "day": 1,
+    "weekday": "六",
+    "start_time": "06:00",
+    "location": "宜蘭縣員山鄉大湖國小",
+    "region": "宜蘭縣",
+    "distances": [
+      {
+        "label": "42.195K",
+        "fee": null,
+        "limit": null
+      },
+      {
+        "label": "21K",
+        "fee": null,
+        "limit": null
+      },
+      {
+        "label": "10K",
+        "fee": null,
+        "limit": null
+      },
+      {
+        "label": "5K",
+        "fee": null,
+        "limit": null
+      }
+    ],
+    "categories": [
+      "10K+",
+      "休閒",
+      "全馬",
+      "半馬"
+    ],
+    "max_km": 42.195,
+    "organizer": "影流文創",
+    "status": "",
+    "status_raw": "",
+    "reg_state": "upcoming",
+    "is_past": false,
+    "is_new": true,
+    "month_tag": "5月",
+    "year": 2027
+  },
+  {
     "name": "2027 Bali Trail 八里越野",
     "link": "https://venturetreks.asia/balitrailtaiwan/",
     "date_raw": "05/01 六 07:30",
@@ -4632,7 +4632,7 @@
     "reg_state": "closed",
     "is_past": false,
     "is_new": false,
-    "month_tag": "5月",
+    "month_tag": "",
     "year": 2027
   },
   {
