@@ -51,7 +51,7 @@
     "status": "已截止",
     "status_raw": "已截止",
     "reg_state": "closed",
-    "is_past": false,
+    "is_past": true,
     "is_new": false,
     "month_tag": "12月",
     "year": 2026
@@ -92,7 +92,7 @@
     "status": "已截止",
     "status_raw": "已截止",
     "reg_state": "closed",
-    "is_past": false,
+    "is_past": true,
     "is_new": false,
     "month_tag": "",
     "year": 2026
@@ -2048,8 +2048,8 @@
     ],
     "max_km": 42.195,
     "organizer": "竹東火車站形象商圈發展協會",
-    "status": "~ 1月01日",
-    "status_raw": "~ 1月01日",
+    "status": "~ 1月01日 (最後一週)",
+    "status_raw": "~ 1月01日 (最後一週)",
     "reg_state": "closed",
     "is_past": false,
     "is_new": false,
