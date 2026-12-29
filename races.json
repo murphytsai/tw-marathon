@@ -1,103 +1,5 @@
 [
   {
-    "name": "2026 鄉鎮之美公益馬拉松—臺中后里場",
-    "link": "https://www.focusline.com.tw/261226IA",
-    "date_raw": "12/26 六 06:00",
-    "month": 12,
-    "day": 26,
-    "weekday": "六",
-    "start_time": "06:00",
-    "location": "臺中市后里區車站東站",
-    "region": "臺中市",
-    "distances": [
-      {
-        "label": "48.6K",
-        "fee": null,
-        "limit": null
-      },
-      {
-        "label": "44K",
-        "fee": null,
-        "limit": null
-      },
-      {
-        "label": "31.8K",
-        "fee": null,
-        "limit": null
-      },
-      {
-        "label": "22K",
-        "fee": null,
-        "limit": null
-      },
-      {
-        "label": "9.8K",
-        "fee": null,
-        "limit": null
-      },
-      {
-        "label": "4.6K",
-        "fee": null,
-        "limit": null
-      }
-    ],
-    "categories": [
-      "休閒",
-      "全馬",
-      "半馬"
-    ],
-    "max_km": 48.6,
-    "organizer": "臺灣鄉鎮之美公益協會",
-    "status": "已截止",
-    "status_raw": "已截止",
-    "reg_state": "closed",
-    "is_past": true,
-    "is_new": false,
-    "month_tag": "12月",
-    "year": 2026
-  },
-  {
-    "name": "2026 高雄捷運蜜柑站長耶誕公益主題路跑",
-    "link": "https://www.joinnow.com.tw/2026Mikanrun#b9-1",
-    "date_raw": "12/26 六 07:00",
-    "month": 12,
-    "day": 26,
-    "weekday": "六",
-    "start_time": "07:00",
-    "location": "高雄市鼓山區棧貳庫廣場",
-    "region": "高雄市",
-    "distances": [
-      {
-        "label": "10K",
-        "fee": 1299,
-        "limit": 1500
-      },
-      {
-        "label": "4K",
-        "fee": 988,
-        "limit": 1000
-      },
-      {
-        "label": "2K",
-        "fee": 1088,
-        "limit": 500
-      }
-    ],
-    "categories": [
-      "10K+",
-      "休閒"
-    ],
-    "max_km": 10.0,
-    "organizer": "高雄捷運股份有限公司",
-    "status": "已截止",
-    "status_raw": "已截止",
-    "reg_state": "closed",
-    "is_past": true,
-    "is_new": false,
-    "month_tag": "",
-    "year": 2026
-  },
-  {
     "name": "2026 LAVA QUEEN 臺北女子二鐵賽",
     "link": "https://bao-ming.com/eb/content/7151#33426",
     "date_raw": "12/27 日",
@@ -124,7 +26,7 @@
     "reg_state": "upcoming",
     "is_past": true,
     "is_new": false,
-    "month_tag": "",
+    "month_tag": "12月",
     "year": 2026
   },
   {
@@ -1226,8 +1128,8 @@
     ],
     "max_km": 10.0,
     "organizer": "芎林鄉公所/芎林鄉民代表會",
-    "status": "11月11日 ~ 12月31日 (最後四天)",
-    "status_raw": "11月11日 ~ 12月31日 (最後四天)",
+    "status": "11月11日 ~ 12月31日 (最後三天)",
+    "status_raw": "11月11日 ~ 12月31日 (最後三天)",
     "reg_state": "open",
     "is_past": false,
     "is_new": false,
@@ -1421,8 +1323,8 @@
     ],
     "max_km": 42.195,
     "organizer": "南投縣仁愛鄉公所",
-    "status": "~ 12月31日 (最後四天)",
-    "status_raw": "~ 12月31日 (最後四天)",
+    "status": "~ 12月31日 (最後三天)",
+    "status_raw": "~ 12月31日 (最後三天)",
     "reg_state": "open",
     "is_past": false,
     "is_new": false,
@@ -1829,8 +1731,8 @@
     ],
     "max_km": 42.195,
     "organizer": "高樹鄉公所",
-    "status": "11月15日 ~ 12月31日 (最後四天)",
-    "status_raw": "11月15日 ~ 12月31日 (最後四天)",
+    "status": "11月15日 ~ 12月31日 (最後三天)",
+    "status_raw": "11月15日 ~ 12月31日 (最後三天)",
     "reg_state": "open",
     "is_past": false,
     "is_new": false,
@@ -1859,8 +1761,8 @@
     ],
     "max_km": 50.0,
     "organizer": "臺北長跑扶輪社/長明賞",
-    "status": "10月15日 ~ 12月31日 (最後四天)",
-    "status_raw": "10月15日 ~ 12月31日 (最後四天)",
+    "status": "10月15日 ~ 12月31日 (最後三天)",
+    "status_raw": "10月15日 ~ 12月31日 (最後三天)",
     "reg_state": "open",
     "is_past": false,
     "is_new": false,
@@ -1907,8 +1809,8 @@
     ],
     "max_km": 42.195,
     "organizer": "大湖地區農會/臺灣鐵人運動協會",
-    "status": "10月01日 ~ 12月31日 (最後四天)",
-    "status_raw": "10月01日 ~ 12月31日 (最後四天)",
+    "status": "10月01日 ~ 12月31日 (最後三天)",
+    "status_raw": "10月01日 ~ 12月31日 (最後三天)",
     "reg_state": "open",
     "is_past": false,
     "is_new": false,
@@ -2048,8 +1950,8 @@
     ],
     "max_km": 42.195,
     "organizer": "竹東火車站形象商圈發展協會",
-    "status": "~ 1月01日 (最後一週)",
-    "status_raw": "~ 1月01日 (最後一週)",
+    "status": "~ 1月01日 (最後四天)",
+    "status_raw": "~ 1月01日 (最後四天)",
     "reg_state": "closed",
     "is_past": false,
     "is_new": false,
@@ -2324,8 +2226,8 @@
     ],
     "max_km": 12.0,
     "organizer": "桃園市體育總會馬拉松委員會/桃園市政府體育局",
-    "status": "~ 12月30日 (最後三天)",
-    "status_raw": "~ 12月30日 (最後三天)",
+    "status": "~ 12月30日 (最後二天)",
+    "status_raw": "~ 12月30日 (最後二天)",
     "reg_state": "open",
     "is_past": false,
     "is_new": false,
@@ -2366,8 +2268,8 @@
     ],
     "max_km": 21.0,
     "organizer": "國際扶輪3502地區",
-    "status": "10月01日 ~ 12月30日 (最後三天)",
-    "status_raw": "10月01日 ~ 12月30日 (最後三天)",
+    "status": "10月01日 ~ 12月30日 (最後二天)",
+    "status_raw": "10月01日 ~ 12月30日 (最後二天)",
     "reg_state": "open",
     "is_past": false,
     "is_new": true,
@@ -2509,7 +2411,7 @@
     "status_raw": "12月18日 ~ 2月20日",
     "reg_state": "closed",
     "is_past": false,
-    "is_new": true,
+    "is_new": false,
     "month_tag": "",
     "year": 2027
   },
@@ -2766,8 +2668,8 @@
     ],
     "max_km": 42.195,
     "organizer": "臺中市慢跑協會",
-    "status": "10月01日 ~ 12月31日 (最後四天)",
-    "status_raw": "10月01日 ~ 12月31日 (最後四天)",
+    "status": "10月01日 ~ 12月31日 (最後三天)",
+    "status_raw": "10月01日 ~ 12月31日 (最後三天)",
     "reg_state": "open",
     "is_past": false,
     "is_new": false,
@@ -3189,8 +3091,8 @@
     ],
     "max_km": 21.1,
     "organizer": "集集鎮公所/臺灣國際馬拉松交流協會",
-    "status": "10月15日 ~ 12月31日 (最後四天)",
-    "status_raw": "10月15日 ~ 12月31日 (最後四天)",
+    "status": "10月15日 ~ 12月31日 (最後三天)",
+    "status_raw": "10月15日 ~ 12月31日 (最後三天)",
     "reg_state": "open",
     "is_past": false,
     "is_new": false,
@@ -3338,8 +3240,8 @@
     ],
     "max_km": 6.0,
     "organizer": "台灣世界展望會",
-    "status": "10月19日 ~ 12月31日 (最後四天)",
-    "status_raw": "10月19日 ~ 12月31日 (最後四天)",
+    "status": "10月19日 ~ 12月31日 (最後三天)",
+    "status_raw": "10月19日 ~ 12月31日 (最後三天)",
     "reg_state": "open",
     "is_past": false,
     "is_new": false,
@@ -4360,8 +4262,8 @@
     ],
     "max_km": 21.0,
     "organizer": "港都科技三三會/順發公益運動協會",
-    "status": "10月01日 ~ 12月31日 (最後四天)",
-    "status_raw": "10月01日 ~ 12月31日 (最後四天)",
+    "status": "10月01日 ~ 12月31日 (最後三天)",
+    "status_raw": "10月01日 ~ 12月31日 (最後三天)",
     "reg_state": "open",
     "is_past": false,
     "is_new": false,
@@ -4798,54 +4700,6 @@
     "status": "12月11日 ~ 3月31日",
     "status_raw": "12月11日 ~ 3月31日",
     "reg_state": "closed",
-    "is_past": false,
-    "is_new": false,
-    "month_tag": "",
-    "year": 2027
-  },
-  {
-    "name": "2027 第二屆冬山河馬拉松",
-    "link": "",
-    "date_raw": "05/15 六",
-    "month": 5,
-    "day": 15,
-    "weekday": "六",
-    "start_time": "",
-    "location": "宜蘭縣冬山鄉冬山火車站",
-    "region": "宜蘭縣",
-    "distances": [
-      {
-        "label": "42.195K",
-        "fee": null,
-        "limit": null
-      },
-      {
-        "label": "21K",
-        "fee": null,
-        "limit": null
-      },
-      {
-        "label": "10K",
-        "fee": null,
-        "limit": null
-      },
-      {
-        "label": "5K",
-        "fee": null,
-        "limit": null
-      }
-    ],
-    "categories": [
-      "10K+",
-      "休閒",
-      "全馬",
-      "半馬"
-    ],
-    "max_km": 42.195,
-    "organizer": "影流文創",
-    "status": "",
-    "status_raw": "",
-    "reg_state": "upcoming",
     "is_past": false,
     "is_new": false,
     "month_tag": "",
@@ -5379,7 +5233,7 @@
     "status_raw": "",
     "reg_state": "upcoming",
     "is_past": false,
-    "is_new": true,
+    "is_new": false,
     "month_tag": "",
     "year": 2027
   },
